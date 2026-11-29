@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-11-26T15:14:33+00:00",
+  "generated_at": "2026-11-29T14:16:16+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-11-26T15:14:33+00:00"
+    "last_synced": "2026-11-29T14:16:16+00:00"
   },
   "members": [
     {
@@ -6636,12 +6636,152 @@
         "South Asia",
         "Terrorism"
       ]
+    },
+    {
+      "id": "alina-nychyk",
+      "name": "Dr Alina Nychyk",
+      "country": "Switzerland",
+      "country_code": "ch",
+      "affiliation": "Zurich University of Applied Sciences",
+      "position": "Senior Researcher",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Eastern neighbours / Russia"
+      ],
+      "wg_leadership": {},
+      "bio": "Dr Alina Nychyk specializes in EU-Ukraine-Russia relations, Russian-Ukrainian war, the EU’s and Ukraine’s foreign policy, security in Europe. She is a Senior Researcher at Zurich University of Applied Sciences and a Guest Lecturer at TU Dresden. Alina teaches European Union’s Politics, Focal Points in Current Affairs and the EU’s Geopolitical Actorness: the Case of Enlargement. She dreams to teach Ukraine’s Foreign Policy.\n\nAlina worked at ETH Zurich and RECET, Vienna University. She earned a PhD in Politics from the University of Manchester (2022), after completing a Master’s at Wroclaw University of Economics and a Bachelor’s at Kyiv National Economic University. Alina worked in international companies, NGOs and European institutions. She is a social activist and a member of the Professional Government of Ukraine and the Young Security Conference. Alina is often invited to talk at summer schools, policy events and to provide her comments to media.\n\nAlina’s book „Ukraine Vis-à-Vis Russia and the EU. Misperceptions of Foreign Challenges in Times of War, 2014–2015” was published by Ibidem Press in 2023 and her recent articles are: “Ukraine’s Strategic Interactions with the EU and Russia during the Turbulent Month of the Crimean Annexation” at Nationalities Papers, “The Geopolitical Chess Game: Ukraine’s Interactions with the EU and Russia at the Onset of the War in Donbas” at Problems of Post-Communism, and “Ukrainian Public Opinion and the Path to Peace with Russia” with Prof Paul D’Anieri at the Special Issue “Russia’s War in Ukraine: Resistance, resilience, and reform” at East European Politics.",
+      "keywords": [
+        "Ukraine",
+        "Russian-Ukrainian war",
+        "Ukraine's foreign policy",
+        "EU foreign policy",
+        "European security"
+      ],
+      "email": "alina.nychyk@zhaw.ch",
+      "website": "https://alinanychyk.com/",
+      "orcid": "0000-0002-1634-4065",
+      "linkedin": "https://www.linkedin.com/in/dr-alina-nychyk-a04bab81/",
+      "twitter": "",
+      "bluesky": "https://bsky.app/profile/alinanychyk.bsky.social",
+      "mastodon": "",
+      "photo": "assets/images/people/alina-nychyk.jpg",
+      "source": "form",
+      "photo_source_sha256": "53c86dfdb96d945f061bbf315b20f0fcde4f84629f26e4daf569e757178e8731",
+      "joined": "2026-11-29",
+      "canonical_keywords": [
+        "EU foreign policy",
+        "European security",
+        "Russian-ukrainian war",
+        "Ukraine's foreign policy"
+      ],
+      "themes": [
+        "European and transatlantic security order",
+        "Foreign policy and diplomacy"
+      ]
+    },
+    {
+      "id": "ahmad-b-usman",
+      "name": "Mr Ahmad B. Usman",
+      "country": "Sweden",
+      "country_code": "se",
+      "affiliation": "Linköping University",
+      "position": "Phd Candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "I'm a PhD candidate in Computer Science at Linköping University, specialising in cybersecurity.\n\nMy research is about keeping computing systems in a trustworthy state: verifying what software a device is really running (remote attestation), changing that software safely (secure software updates) and learning from what goes wrong (vulnerability analysis) — with a focus on embedded and IoT systems.",
+      "keywords": [
+        "vulnerability analysis",
+        "secure software updates",
+        "remote attestation",
+        "trusted computing"
+      ],
+      "email": "abusma4n@gmail.com",
+      "website": "https://ahmadusman.eu/",
+      "orcid": "0000-0001-6781-1420",
+      "linkedin": "https://www.linkedin.com/in/abusm4n",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/ahmad-b-usman.jpg",
+      "source": "form",
+      "photo_source_sha256": "151d3538d0fee72a00d55d54fd886477cdead4bcc1eb0dd08cdadb4c8ea426b2",
+      "joined": "2026-11-29",
+      "canonical_keywords": [
+        "Remote attestation",
+        "Secure software updates",
+        "Trusted computing",
+        "Vulnerability analysis"
+      ],
+      "themes": [
+        "Cyber and emerging technology"
+      ]
+    },
+    {
+      "id": "mehdi-yadir-goldfeil",
+      "name": "Mr Mehdi Yadir Goldfeil",
+      "country": "France",
+      "country_code": "fr",
+      "affiliation": "Paris 1",
+      "position": "Independent researcher (pre-doctoral)",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Asia"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Mehdi Yadir Goldfeil is an independent researcher preparing a doctoral project in international relations and strategic studies. His research asks whether a grand strategy can be demonstrated from the outside, using China's technology strategy as a test case. A current paper examines Chinese submarine cable projects in the Mediterranean and their implications for European digital resilience.\n\nHe holds a Master's in the history of international relations (War Studies track) and a Master's in IT management, both from Université Paris 1 Panthéon-Sorbonne. His first thesis studied the French reception of Sino-Vietnamese military doctrines (1946–1963); his second, which received the jury's commendation, analysed the systemic logics of AI projects at SNCF.",
+      "keywords": [
+        "Grand strategy",
+        "China",
+        "Technology strategy",
+        "Submarine cables",
+        "Digital sovereignty"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/mehdi-yadir-goldfeil.jpg",
+      "source": "form",
+      "photo_source_sha256": "1b95d5ce7d8a25271c0dd646d2c145885302f8ab55c2538daffc0701c228209c",
+      "joined": "2026-11-29",
+      "canonical_keywords": [
+        "China",
+        "Digital sovereignty",
+        "Grand strategy",
+        "Submarine cables",
+        "Technology strategy"
+      ],
+      "themes": [
+        "Cyber and emerging technology",
+        "Strategy and deterrence"
+      ]
     }
   ],
   "keyword_aggregate": [
     {
       "keyword": "European security",
-      "count": 14
+      "count": 15
     },
     {
       "keyword": "Cybersecurity",
@@ -6700,6 +6840,10 @@
       "count": 5
     },
     {
+      "keyword": "EU foreign policy",
+      "count": 5
+    },
+    {
       "keyword": "International relations",
       "count": 5
     },
@@ -6716,11 +6860,11 @@
       "count": 5
     },
     {
-      "keyword": "EU foreign policy",
+      "keyword": "Foreign policy analysis",
       "count": 4
     },
     {
-      "keyword": "Foreign policy analysis",
+      "keyword": "Grand strategy",
       "count": 4
     },
     {
@@ -6760,11 +6904,11 @@
       "count": 3
     },
     {
-      "keyword": "European strategic autonomy",
+      "keyword": "Digital sovereignty",
       "count": 3
     },
     {
-      "keyword": "Grand strategy",
+      "keyword": "European strategic autonomy",
       "count": 3
     },
     {
@@ -6829,10 +6973,6 @@
     },
     {
       "keyword": "Defence economics",
-      "count": 2
-    },
-    {
-      "keyword": "Digital sovereignty",
       "count": 2
     },
     {
@@ -7037,6 +7177,10 @@
     },
     {
       "keyword": "Capability planning",
+      "count": 1
+    },
+    {
+      "keyword": "China",
       "count": 1
     },
     {
@@ -7764,6 +7908,10 @@
       "count": 1
     },
     {
+      "keyword": "Remote attestation",
+      "count": 1
+    },
+    {
       "keyword": "Requirements",
       "count": 1
     },
@@ -7796,6 +7944,10 @@
       "count": 1
     },
     {
+      "keyword": "Russian-ukrainian war",
+      "count": 1
+    },
+    {
       "keyword": "Russia’s geopolitics in the black sea region",
       "count": 1
     },
@@ -7805,6 +7957,10 @@
     },
     {
       "keyword": "Science and innovation policies",
+      "count": 1
+    },
+    {
+      "keyword": "Secure software updates",
       "count": 1
     },
     {
@@ -7904,6 +8060,10 @@
       "count": 1
     },
     {
+      "keyword": "Submarine cables",
+      "count": 1
+    },
+    {
       "keyword": "Subversion",
       "count": 1
     },
@@ -7917,6 +8077,10 @@
     },
     {
       "keyword": "Technology spillovers",
+      "count": 1
+    },
+    {
+      "keyword": "Technology strategy",
       "count": 1
     },
     {
@@ -7956,7 +8120,15 @@
       "count": 1
     },
     {
+      "keyword": "Trusted computing",
+      "count": 1
+    },
+    {
       "keyword": "Turkish foreign policy",
+      "count": 1
+    },
+    {
+      "keyword": "Ukraine's foreign policy",
       "count": 1
     },
     {
@@ -7982,16 +8154,20 @@
     {
       "keyword": "Visual threat detection",
       "count": 1
+    },
+    {
+      "keyword": "Vulnerability analysis",
+      "count": 1
     }
   ],
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 40
+      "count": 42
     },
     {
       "theme": "Foreign policy and diplomacy",
-      "count": 40
+      "count": 41
     },
     {
       "theme": "Security and defence",
@@ -8007,11 +8183,11 @@
     },
     {
       "theme": "European and transatlantic security order",
-      "count": 24
+      "count": 25
     },
     {
       "theme": "Strategy and deterrence",
-      "count": 24
+      "count": 25
     },
     {
       "theme": "War, military history and armed conflict",
@@ -8323,6 +8499,7 @@
     "Russian foreign policy": "Foreign policy and diplomacy",
     "Scenario foresight and planning": "Disciplines, theory and methods",
     "Science and innovation policies": "Cyber and emerging technology",
+    "Secure software updates": "Cyber and emerging technology",
     "Securitisation": "Disciplines, theory and methods",
     "Security": "Security and defence",
     "Security and defence": "Security and defence",
@@ -8359,6 +8536,7 @@
     "Surveillance": "Intelligence, information and influence",
     "Systems resilience": "Crisis management and critical systems resilience",
     "Technology spillovers": "Cyber and emerging technology",
+    "Technology strategy": "Strategy and deterrence",
     "Terrorism and political violence": "War, military history and armed conflict",
     "Text as data": "Disciplines, theory and methods",
     "Theory": "Disciplines, theory and methods",
@@ -8375,6 +8553,7 @@
     "UN": "EU, UN and other international organisations",
     "US foreign policy": "Foreign policy and diplomacy",
     "US–China relations": "Foreign policy and diplomacy",
+    "Ukraine's foreign policy": "Foreign policy and diplomacy",
     "Unification": "Peace, mediation and reconciliation",
     "Violence and restraint": "Transnational and human security",
     "Visual threat detection": "Cyber and emerging technology",
@@ -8383,7 +8562,7 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 88
+      "count": 90
     },
     {
       "region": "Global and cross-regional",
@@ -8391,7 +8570,7 @@
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 32
+      "count": 33
     },
     {
       "region": "Europe - Western Balkans",
@@ -8407,7 +8586,7 @@
     },
     {
       "region": "Asia",
-      "count": 17
+      "count": 18
     },
     {
       "region": "Africa",
