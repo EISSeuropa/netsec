@@ -359,15 +359,15 @@
     "essc-2027.html": {
       "fr": {
         "file": "essc-2027.fr.html",
-        "source_sha1": "8433f3d09bbcbb875c56147986c318acde2d5e47",
-        "translated_on": "2026-11-30",
+        "source_sha1": "2d78932da68f17e532f5be8f88e5def7ca950b29",
+        "translated_on": "2026-11-20",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "essc-2027.de.html",
-        "source_sha1": "8433f3d09bbcbb875c56147986c318acde2d5e47",
-        "translated_on": "2026-11-30",
+        "source_sha1": "2d78932da68f17e532f5be8f88e5def7ca950b29",
+        "translated_on": "2026-11-20",
         "status": "beta",
         "reviewed_by": null
       }
