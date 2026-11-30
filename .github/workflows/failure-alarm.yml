@@ -8,19 +8,20 @@
 # before anyone looked. This workflow turns any failure into a tracking
 # issue the maintainer actually sees.
 #
-# Mechanics: `workflow_run` fires when a listed workflow completes (it only
-# triggers for runs on the default branch, which is exactly the scheduled
-# and deploy population). It does not fire for a run another workflow
-# started with its GITHUB_TOKEN, so every listed workflow must be started by
-# push, schedule, a person or a PAT. Every workflow with a `schedule:`
-# trigger belongs in the list, and so do the Bluesky publisher, whose
-# runs start on a push to main, and the news publisher, whose runs start
-# when a publisher files or labels an issue (#2163). On a failure it opens an issue titled after
+# Mechanics: `workflow_run` fires when a listed workflow completes, on any
+# branch. The `if:` below drops pull-request runs except those on the bots'
+# `*/auto` branches, which nobody watches. It does not fire for a run
+# another workflow started with its GITHUB_TOKEN, so every listed workflow
+# must be started by push, schedule, a person or a PAT. Every workflow
+# but this one and the reusable _pycheck.yml belongs in the list, and
+# scripts/check-notification-map.py fails a PR that leaves one out
+# (docs/notifications.md). On a failure it opens an issue titled after
 # the failed workflow, or comments on the existing open one so repeat
 # failures thread instead of spamming. Issues carry the `automated` and
 # `bug` labels and the "Backlog — Under watch" milestone (CLAUDE.md §10: no
 # open issue without a milestone), and are assigned to the maintainer
-# accounts so the failure arrives as a notification. An unassigned bot
+# accounts in the repository variable IT_ALERT_ASSIGNEES so the failure
+# arrives as a notification at admin@ (docs/notifications.md). An unassigned bot
 # issue notifies nobody: #1944 sat unread for four days. Close the issue
 # once the underlying cause is fixed.
 #
@@ -55,6 +56,26 @@ on:
       - Lock closed issues
       - Publish to Bluesky (approval-gated)
       - Publish news from issue
+      - Keyword themes issue
+      - Issue lifecycle comment
+      - Python tests
+      - Check the LinkedIn and Bluesky credentials
+      - SHA-pin comment check
+      - Lint brand consistency
+      - Calendar drift check
+      - CodeQL shim for Dependabot
+      - css class-collisions
+      - data shape + render smoke
+      - directory interactions
+      - external-link arrows
+      - i18n drift check
+      - Lighthouse (budgets)
+      - News RSS drift check
+      - Preview the social posts of a news PR
+      - Notification map check
+      - Pagefind build sanity check
+      - SEO + asset cache-bust check
+      - Target size (44px floor)
     types: [completed]
 
 permissions:
@@ -63,7 +84,9 @@ permissions:
 jobs:
   alarm:
     name: Open or update the alarm issue
-    if: contains(fromJSON('["failure","timed_out","startup_failure"]'), github.event.workflow_run.conclusion)
+    # A person's own PR shows its failures to that person. A bot PR on a
+    # `*/auto` branch stays open and unmerged with nobody watching it.
+    if: contains(fromJSON('["failure","timed_out","startup_failure"]'), github.event.workflow_run.conclusion) && (github.event.workflow_run.event != 'pull_request' || endsWith(github.event.workflow_run.head_branch, '/auto'))
     runs-on: ubuntu-latest
     steps:
       - name: File or thread the failure
@@ -73,11 +96,20 @@ jobs:
           RUN_URL: ${{ github.event.workflow_run.html_url }}
           RUN_STARTED: ${{ github.event.workflow_run.run_started_at }}
           RUN_ATTEMPT: ${{ github.event.workflow_run.run_attempt }}
-          # Maintainer accounts, comma-separated as `gh --assignee` takes them.
-          ALARM_ASSIGNEES: EISSeuropa,APB-LDN
+          RUN_EVENT: ${{ github.event.workflow_run.event }}
+          RUN_BRANCH: ${{ github.event.workflow_run.head_branch }}
+          # Who IT alerts reach (docs/notifications.md). Comma-separated, as
+          # `gh --assignee` takes them. The repository variable IT_ALERT_ASSIGNEES
+          # names the account whose notification email is admin@. Until it is
+          # set, both maintainer accounts are assigned, so no alarm goes unseen.
+          ALARM_ASSIGNEES: ${{ vars.IT_ALERT_ASSIGNEES || 'EISSeuropa,APB-LDN' }}
         run: |
           set -euo pipefail
           title="CI alarm: \"${WF_NAME}\" failed"
+          # A bot PR's failure gets its own thread, apart from main's.
+          if [ "$RUN_EVENT" = "pull_request" ]; then
+            title="${title} on ${RUN_BRANCH}"
+          fi
           body="The **${WF_NAME}** workflow failed.
 
           - Run: ${RUN_URL} (attempt ${RUN_ATTEMPT})

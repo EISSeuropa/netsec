@@ -260,7 +260,9 @@ jobs:
             data-sync
           # Reviewer line is purely the change-awareness signal; the PR
           # auto-merges via the next step regardless.
-          reviewers: APB-LDN
+          # A day-to-day notice (docs/notifications.md): NOTICE_ASSIGNEES names
+          # the account whose notification email is arthur.laudrain@.
+          reviewers: ${{ vars.NOTICE_ASSIGNEES || 'APB-LDN' }}
 
       - name: Arm auto-merge on the auto-PR
         if: steps.create-pr.outputs.pull-request-number

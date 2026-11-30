@@ -1,0 +1,24 @@
+# Notification map check (docs/notifications.md).
+#
+# Runs scripts/check-notification-map.py on every PR that touches a
+# workflow, the script or the doc. It fails when a workflow has no row in
+# docs/notifications.md, or when a workflow that runs unattended is missing
+# from failure-alarm.yml, so its failures would reach nobody.
+name: Notification map check
+
+on:
+  pull_request:
+    paths:
+      - '.github/workflows/**'
+      - 'docs/notifications.md'
+      - 'scripts/check-notification-map.py'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  notification-map:
+    uses: ./.github/workflows/_pycheck.yml
+    with:
+      command: python3 scripts/check-notification-map.py

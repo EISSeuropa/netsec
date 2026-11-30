@@ -108,6 +108,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           EXPIRES: ${{ steps.token-age.outputs.expires }}
+          # An IT alert: assigned to IT_ALERT_ASSIGNEES so it reaches admin@
+          # (docs/notifications.md). If an assignee ever loses access, it is
+          # still filed unassigned.
+          ASSIGNEES: ${{ vars.IT_ALERT_ASSIGNEES || 'EISSeuropa,APB-LDN' }}
         run: |
           set -uo pipefail
           title="LinkedIn refresh token expires on ${EXPIRES}"
@@ -123,4 +127,5 @@ jobs:
             echo ""
             echo "Opened by the linkedin-version-check workflow (#2130)."
           } > /tmp/token-reminder.md
-          gh issue create --title "$title" --body-file /tmp/token-reminder.md --label bug
+          gh issue create --title "$title" --body-file /tmp/token-reminder.md --label bug --assignee "$ASSIGNEES" \
+            || gh issue create --title "$title" --body-file /tmp/token-reminder.md --label bug

@@ -248,7 +248,9 @@ jobs:
           # human eyeball before merge is worth the small friction. (A new
           # country's flag is now auto-bundled by the --ensure-flags step
           # above, so it no longer blocks the PR from going green.)
-          reviewers: APB-LDN
+          # A day-to-day notice (docs/notifications.md): NOTICE_ASSIGNEES names
+          # the account whose notification email is arthur.laudrain@.
+          reviewers: ${{ vars.NOTICE_ASSIGNEES || 'APB-LDN' }}
           # The accounts in the repository variable PROFILE_APPROVERS are
           # assigned, so GitHub notifies them too. A collaborator among them
           # can do the read and the merge in the maintainer's place (#2164).
