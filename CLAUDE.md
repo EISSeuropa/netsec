@@ -38,6 +38,15 @@ publishes data another repository uses.
   A merged or closed pull request takes no more commits and no edits.
   Start a new branch from the freshly fetched default branch and open a
   new pull request.
+- Notifications (mandatory, set 30 November 2026): IT alerts (a failed
+  run, an error, a missed heartbeat, an expired token) go to
+  admin@eiss-europa.com. Day-to-day notifications (an application, a
+  draft waiting, an approval, a leaver) go to arthur.laudrain@eiss-europa.com.
+  Nothing fails silently: a caught error sends an IT alert or counts as
+  a problem on the status web app, never the log alone. A PR that adds
+  or changes a workflow, script or trigger names both routes and adds
+  its row to `docs/notifications.md` in the EISS site repository and to
+  the DevOps handbook section "Notifications and failure alerts".
 - How a system works goes in its repository. How EISS operates it and
   who holds access go in the EISS DevOps handbook (EISS Restricted >
   DevOps). Secrets go only in the password manager.

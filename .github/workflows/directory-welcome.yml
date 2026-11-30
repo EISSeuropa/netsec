@@ -285,6 +285,10 @@ jobs:
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           RUN_URL: ${{ github.server_url }}/${{ github.repository }}/actions/runs/${{ github.run_id }}
+          # An IT alert: assigned to IT_ALERT_ASSIGNEES so it reaches admin@
+          # (docs/notifications.md). If an assignee ever loses access, it is
+          # still filed unassigned.
+          ASSIGNEES: ${{ vars.IT_ALERT_ASSIGNEES || 'EISSeuropa,APB-LDN' }}
         run: |
           set -uo pipefail
           {
@@ -307,5 +311,6 @@ jobs:
           if [ -n "$existing" ]; then
             gh issue comment "$existing" --body-file /tmp/social-alert.md
           else
-            gh issue create --title "$title" --body-file /tmp/social-alert.md --label bug
+            gh issue create --title "$title" --body-file /tmp/social-alert.md --label bug --assignee "$ASSIGNEES" \
+              || gh issue create --title "$title" --body-file /tmp/social-alert.md --label bug
           fi

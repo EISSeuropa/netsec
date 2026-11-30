@@ -585,7 +585,8 @@ sweep (rule §11).
 │   ├── css-class-collisions.yml     # Lint: one class's rules claimed twice, or split >200 lines apart, in site.css
 │   ├── _pycheck.yml                 # Reusable: checkout + Python 3.12 + one check command, called by the single-command lints
 │   ├── codeql-dependabot-shim.yml   # Posts the required CodeQL contexts on Dependabot PRs, which CodeQL default setup skips
-│   ├── failure-alarm.yml            # Opens or threads an assigned issue when a scheduled workflow or the deploy fails
+│   ├── failure-alarm.yml            # Opens or threads an issue assigned to IT_ALERT_ASSIGNEES when a listed workflow fails (docs/notifications.md)
+│   ├── notification-map-check.yml   # PRs: every workflow has a row in docs/notifications.md and is in the failure alarm
 │   ├── autopr-token-health.yml      # Weekly: opens an issue when AUTOPR_TOKEN is missing, rejected, or near expiry
 │   ├── issue-lifecycle-comment.yml  # Posts the standard comment when a needs-info / duplicate / wontfix label lands
 │   ├── issue-sweep.yml              # Daily: closes needs-info issues with no reply in 60 days

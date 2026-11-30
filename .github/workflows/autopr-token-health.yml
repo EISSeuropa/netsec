@@ -74,6 +74,10 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           STATUS: ${{ steps.check.outputs.status }}
           DETAIL: ${{ steps.check.outputs.detail }}
+          # An IT alert: assigned to IT_ALERT_ASSIGNEES so it reaches admin@
+          # (docs/notifications.md). If an assignee ever loses access, it is
+          # still filed unassigned.
+          ASSIGNEES: ${{ vars.IT_ALERT_ASSIGNEES || 'EISSeuropa,APB-LDN' }}
         run: |
           set -uo pipefail
           title="AUTOPR_TOKEN needs attention (${STATUS})"
@@ -85,5 +89,6 @@ jobs:
           if [ -n "$existing" ]; then
             gh issue comment "$existing" --body "$body"
           else
-            gh issue create --title "$title" --body "$body" --label bug
+            gh issue create --title "$title" --body "$body" --label bug --assignee "$ASSIGNEES" \
+              || gh issue create --title "$title" --body "$body" --label bug
           fi

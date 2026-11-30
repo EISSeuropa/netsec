@@ -208,4 +208,6 @@ jobs:
           # mobile push the auto-PR opening. The PR is not
           # auto-merged: like the bios sync, it changes member data,
           # so the maintainer merges it by hand once checks pass.
-          reviewers: APB-LDN
+          # A day-to-day notice (docs/notifications.md): NOTICE_ASSIGNEES names
+          # the account whose notification email is arthur.laudrain@.
+          reviewers: ${{ vars.NOTICE_ASSIGNEES || 'APB-LDN' }}
