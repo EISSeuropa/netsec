@@ -971,6 +971,17 @@ def test_pr_title_and_overview() -> None:
            "Dr Alexandra Petrova" in overview and "Germany" in overview,
            True)
 
+    expect("case-new: a full name raises no surname flag",
+           "Names with no surname" in overview, False)
+
+    # Case 1b: a new member who typed only a given name.
+    diff = classify_diff([], [_bio("max", "Mr Maximus"), _bio("jo", "Prof Dr Jo Roe")], [])
+    overview = render_pr_body_overview(diff)
+    expect("case-one-word: flagged under Review flags",
+           "### Names with no surname (1)\n" in overview
+           and "- Mr Maximus\n" in overview and "- Prof Dr Jo Roe" not in overview,
+           True)
+
     # Case 2: a single photo-only update (the workaround case for the
     # Google Forms file-upload-edit bug).
     prior = _bio("alex", "Dr Alexandra Petrova",
@@ -1485,7 +1496,7 @@ def test_pr_overview_review_flags() -> None:
                 "twitter": "", "bluesky": "", "mastodon": "", "photo": "",
                 "source": "form"}
 
-    diff = classify_diff([], [_bio("alex", "Alex")], [])
+    diff = classify_diff([], [_bio("alex", "Alex Roe")], [])
 
     # Both signals empty: the section is absent entirely.
     clean = render_pr_body_overview(diff, set(), [])
