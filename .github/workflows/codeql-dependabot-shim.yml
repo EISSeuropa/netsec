@@ -1,4 +1,4 @@
-# Satisfy the required CodeQL status checks on Dependabot PRs.
+# Satisfy the required CodeQL status checks on Dependabot PRs (step 1 of 2).
 #
 # Why this exists
 #   CodeQL "default setup" does not analyse Dependabot pull requests. Instead of
@@ -9,43 +9,26 @@
 #   Dependabot PR sits BLOCKED forever on checks that never arrive (e.g. an
 #   actions-only bump like #1222).
 #
-#   Dependabot bumps are low-risk and CodeQL was never analysing them anyway, so
-#   this posts the three required contexts (plus the umbrella `CodeQL`) as
-#   success for Dependabot PRs only. Human-authored PRs are untouched: the job
-#   is gated on the Dependabot actor, so real CodeQL gating still applies to
-#   everyone else.
-#
-# Why pull_request_target
+# Why two workflows
 #   The token on a Dependabot `pull_request` run is read-only, so it cannot
-#   write commit statuses. `pull_request_target` runs from the base branch with
-#   a writable token. No PR code is checked out here (the job only posts
-#   statuses), so the usual pull_request_target code-execution risk does not
-#   apply.
+#   write commit statuses. This workflow does nothing but mark the Dependabot
+#   PR. Its completion starts codeql-dependabot-status.yml through
+#   `workflow_run`, which runs from main with a writable token and posts the
+#   statuses. Until 3 December 2026 this was one `pull_request_target`
+#   workflow, but GitHub now refuses that trigger on public repositories
+#   without an Actions policy, and every PR's run ended in a startup failure.
 name: CodeQL shim for Dependabot
 
 on:
-  pull_request_target:
+  pull_request:
     types: [opened, synchronize, reopened]
 
-permissions:
-  statuses: write
+permissions: {}
 
 jobs:
-  shim:
-    name: Satisfy CodeQL contexts for Dependabot
+  mark:
+    name: Mark a Dependabot PR for the CodeQL status shim
     if: github.actor == 'dependabot[bot]'
     runs-on: ubuntu-latest
     steps:
-      - name: Post success for the CodeQL status contexts
-        env:
-          GH_TOKEN: ${{ github.token }}
-          REPO: ${{ github.repository }}
-          SHA: ${{ github.event.pull_request.head.sha }}
-        run: |
-          for ctx in "CodeQL" "Analyze (actions)" "Analyze (javascript-typescript)" "Analyze (python)"; do
-            gh api "repos/$REPO/statuses/$SHA" \
-              -f state=success \
-              -f context="$ctx" \
-              -f description="Dependabot PR: CodeQL default setup does not analyse these; satisfied by codeql-dependabot-shim." \
-              --silent
-          done
+      - run: echo "Dependabot PR; codeql-dependabot-status.yml posts the CodeQL contexts."
