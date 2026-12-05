@@ -375,6 +375,13 @@ _LEADING_TITLE_RE = re.compile(
     r"(?i)^(Professor|Prof|Doctor|Dr|Mrs|Mr|Ms|Mx)\.?(?:\s+|$)")
 
 
+def strip_titles(name: str) -> str:
+    """The name without its leading honorifics ("Prof Dr Jane Roe" -> "Jane Roe")."""
+    while (bare := _LEADING_TITLE_RE.sub("", name, count=1)) != name:
+        name = bare
+    return name.strip()
+
+
 def build_name(row: dict, cols: dict) -> str:
     """Assemble a member's display name from the form row, in house style.
 
@@ -2196,8 +2203,17 @@ def render_pr_body_overview(
         seen_rw.add(key)
         flag_rewrites.append(r)
 
+    # A new member whose name is one word once the titles are gone typed
+    # only a given name into "Full name" ("Mr Maximilian", PR #2309). The
+    # slug and photo paths take that word, so the name is fixed in the
+    # Sheet before merging.
+    flag_one_word = [
+        m.get("name") for m in new
+        if len(strip_titles(m.get("name") or "").split()) == 1
+    ]
+
     has_changes = bool(new or upd or rm or photos)
-    has_flags = bool(flag_keywords or flag_rewrites or placed)
+    has_flags = bool(flag_keywords or flag_rewrites or placed or flag_one_word)
     if not (has_changes or has_flags):
         return ""
 
@@ -2259,6 +2275,18 @@ def render_pr_body_overview(
     if has_flags:
         lines.append("## Review flags")
         lines.append("")
+        if flag_one_word:
+            lines.append(f"### Names with no surname ({len(flag_one_word)})")
+            lines.append("")
+            lines.append(
+                "Each name is a single word after the title, so the member probably "
+                "typed only a given name. Correct the Full name cell in the Sheet "
+                "and re-run the sync before merging. The id and the headshot paths "
+                "are built from the name."
+            )
+            lines.append("")
+            lines += [f"- {n}" for n in flag_one_word]
+            lines.append("")
         if flag_keywords:
             lines.append(
                 f"### Keywords with no theme (won't cluster) ({len(flag_keywords)})"
