@@ -586,7 +586,7 @@ sweep (rule §11).
 │   ├── _pycheck.yml                 # Reusable: checkout + Python 3.12 + one check command, called by the single-command lints
 │   ├── codeql-dependabot-shim.yml   # Marks a Dependabot PR so codeql-dependabot-status.yml runs (CodeQL default setup skips these PRs)
 │   ├── codeql-dependabot-status.yml # workflow_run: posts the required CodeQL contexts on the Dependabot PR's head commit
-│   ├── failure-alarm.yml            # Opens or threads an issue assigned to IT_ALERT_ASSIGNEES when a listed workflow fails (docs/notifications.md)
+│   ├── failure-alarm.yml            # Opens or threads an issue assigned to IT_ALERT_ASSIGNEES when a listed workflow fails, and daily for any run that failed at startup (docs/notifications.md)
 │   ├── notification-map-check.yml   # PRs: every workflow has a row in docs/notifications.md and is in the failure alarm
 │   ├── autopr-token-health.yml      # Weekly: opens an issue when AUTOPR_TOKEN is missing, rejected, or near expiry
 │   ├── issue-lifecycle-comment.yml  # Posts the standard comment when a needs-info / duplicate / wontfix label lands

@@ -62,7 +62,7 @@ shows its failures to that person.
 | `directory-interactions.yml` | PRs | Failure alarm (bot PRs only) | None |
 | `directory-welcome.yml` | Tuesdays | Failure alarm, and an issue to `IT_ALERT_ASSIGNEES` when a channel failed | None (auto-merged ledger) |
 | `external-link-arrows.yml` | PRs | Failure alarm (bot PRs only) | None |
-| `failure-alarm.yml` | When a listed workflow ends | Itself: a failed alarm shows in the Actions tab only, the one gap this table accepts | None |
+| `failure-alarm.yml` | When a listed workflow ends, and daily for startup failures | Itself: a failed alarm shows in the Actions tab only, the one gap this table accepts | None |
 | `i18n-drift.yml` | PRs | Failure alarm (bot PRs only) | None |
 | `issue-lifecycle-comment.yml` | Issue labelled | Failure alarm | Comment to the reporter |
 | `issue-sweep.yml` | Daily | Failure alarm | None |
