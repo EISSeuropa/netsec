@@ -64,6 +64,7 @@ on:
       - Lint brand consistency
       - Calendar drift check
       - CodeQL shim for Dependabot
+      - CodeQL shim statuses for Dependabot
       - css class-collisions
       - data shape + render smoke
       - directory interactions

@@ -56,6 +56,7 @@ shows its failures to that person.
 | `calendar-drift.yml` | PRs | Failure alarm (bot PRs only) | None |
 | `check-social-credentials.yml` | By hand | Failure alarm | None |
 | `codeql-dependabot-shim.yml` | Dependabot PRs | Failure alarm (bot PRs only) | None |
+| `codeql-dependabot-status.yml` | When the CodeQL shim ends | Failure alarm | None |
 | `css-class-collisions.yml` | PRs | Failure alarm (bot PRs only) | None |
 | `data-shape-check.yml` | PRs | Failure alarm (bot PRs only) | None |
 | `directory-interactions.yml` | PRs | Failure alarm (bot PRs only) | None |

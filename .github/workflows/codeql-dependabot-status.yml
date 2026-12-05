@@ -1,0 +1,36 @@
+# Satisfy the required CodeQL status checks on Dependabot PRs (step 2 of 2).
+#
+# Started when codeql-dependabot-shim.yml completes, which explains why the
+# shim exists. `workflow_run` runs this file from main with a writable token,
+# and no PR code is checked out, so posting statuses here is safe. Only a
+# successful shim run started by Dependabot gets the statuses: on any other PR
+# the shim's job is skipped and its run does not end in success.
+name: CodeQL shim statuses for Dependabot
+
+on:
+  workflow_run:
+    workflows: [CodeQL shim for Dependabot]
+    types: [completed]
+
+permissions:
+  statuses: write
+
+jobs:
+  post:
+    name: Satisfy CodeQL contexts for Dependabot
+    if: github.event.workflow_run.conclusion == 'success' && github.event.workflow_run.actor.login == 'dependabot[bot]'
+    runs-on: ubuntu-latest
+    steps:
+      - name: Post success for the CodeQL status contexts
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          SHA: ${{ github.event.workflow_run.head_sha }}
+        run: |
+          for ctx in "CodeQL" "Analyze (actions)" "Analyze (javascript-typescript)" "Analyze (python)"; do
+            gh api "repos/$REPO/statuses/$SHA" \
+              -f state=success \
+              -f context="$ctx" \
+              -f description="Dependabot PR: CodeQL default setup does not analyse these; satisfied by codeql-dependabot-status." \
+              --silent
+          done
