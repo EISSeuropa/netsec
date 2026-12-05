@@ -32,6 +32,13 @@
 # `cancelled` would file an issue most days. That outage needs the
 # deployments-API check in §16 rather than this workflow.
 #
+# A run that fails at startup (a trigger GitHub refuses, a workflow file it
+# cannot parse) does not always send `workflow_run`: the CodeQL shim failed
+# at startup on every PR from 3 to 5 December 2026 and no alarm ran (#2312).
+# The daily schedule below therefore also lists the last 26 hours of
+# `startup_failure` runs through the API and files them the same way. The
+# windows overlap, so a run URL already in its issue is skipped.
+#
 # Ported from the EISS repo's equivalent (EISSeuropa/EISSeuropa.github.io#56).
 #
 # No third-party actions, so nothing to SHA-pin: the step uses the
@@ -78,21 +85,26 @@ on:
       - SEO + asset cache-bust check
       - Target size (44px floor)
     types: [completed]
+  schedule:
+    - cron: '41 6 * * *'   # Daily 06:41 UTC: the startup-failure sweep
 
 permissions:
   issues: write
+  actions: read
 
 jobs:
   alarm:
     name: Open or update the alarm issue
     # A person's own PR shows its failures to that person. A bot PR on a
     # `*/auto` branch stays open and unmerged with nobody watching it.
-    if: contains(fromJSON('["failure","timed_out","startup_failure"]'), github.event.workflow_run.conclusion) && (github.event.workflow_run.event != 'pull_request' || endsWith(github.event.workflow_run.head_branch, '/auto'))
+    # The schedule always runs: its step does the same filtering itself.
+    if: github.event_name == 'schedule' || (contains(fromJSON('["failure","timed_out","startup_failure"]'), github.event.workflow_run.conclusion) && (github.event.workflow_run.event != 'pull_request' || endsWith(github.event.workflow_run.head_branch, '/auto')))
     runs-on: ubuntu-latest
     steps:
       - name: File or thread the failure
         env:
           GH_TOKEN: ${{ github.token }}
+          EVENT_NAME: ${{ github.event_name }}
           WF_NAME: ${{ github.event.workflow_run.name }}
           RUN_URL: ${{ github.event.workflow_run.html_url }}
           RUN_STARTED: ${{ github.event.workflow_run.run_started_at }}
@@ -106,38 +118,64 @@ jobs:
           ALARM_ASSIGNEES: ${{ vars.IT_ALERT_ASSIGNEES || 'EISSeuropa,APB-LDN' }}
         run: |
           set -euo pipefail
-          title="CI alarm: \"${WF_NAME}\" failed"
-          # A bot PR's failure gets its own thread, apart from main's.
-          if [ "$RUN_EVENT" = "pull_request" ]; then
-            title="${title} on ${RUN_BRANCH}"
+
+          # One tab-separated line per failed run: name, URL, start, attempt,
+          # event, branch. A workflow_run event gives one line. The schedule
+          # gives every startup failure of the last 26 hours, filtered as the
+          # job's `if:` filters a workflow_run event.
+          if [ "$EVENT_NAME" = "schedule" ]; then
+            since=$(date -u -d '26 hours ago' +%Y-%m-%dT%H:%M:%SZ)
+            runs=$(gh api "repos/$GITHUB_REPOSITORY/actions/runs?status=startup_failure&created=>=$since&per_page=100" \
+              --jq '.workflow_runs[]
+                | select(.event != "pull_request" or (.head_branch | endswith("/auto")))
+                | [.name, .html_url, .run_started_at, .run_attempt, .event, .head_branch] | @tsv')
+          else
+            runs=$(printf '%s\t%s\t%s\t%s\t%s\t%s' "$WF_NAME" "$RUN_URL" "$RUN_STARTED" "$RUN_ATTEMPT" "$RUN_EVENT" "$RUN_BRANCH")
           fi
-          body="The **${WF_NAME}** workflow failed.
+          [ -n "$runs" ] || { echo "No failed runs to file."; exit 0; }
+
+          while IFS=$'\t' read -r WF_NAME RUN_URL RUN_STARTED RUN_ATTEMPT RUN_EVENT RUN_BRANCH; do
+            title="CI alarm: \"${WF_NAME}\" failed"
+            # A bot PR's failure gets its own thread, apart from main's.
+            if [ "$RUN_EVENT" = "pull_request" ]; then
+              title="${title} on ${RUN_BRANCH}"
+            fi
+            body="The **${WF_NAME}** workflow failed.
 
           - Run: ${RUN_URL} (attempt ${RUN_ATTEMPT})
           - Started: ${RUN_STARTED}
 
           Filed automatically by the failure-alarm workflow. Close this issue once the underlying cause is fixed. A later failure of the same workflow opens a fresh issue."
 
-          # Exact title match in jq. A quoted `--search` breaks on the quotes
-          # inside the title and files a duplicate (EISS #1760).
-          export title
-          existing=$(gh issue list --repo "$GITHUB_REPOSITORY" \
-            --state open --label automated --limit 100 \
-            --json number,title \
-            --jq 'map(select(.title == env.title))[0].number // empty')
+            # Exact title match in jq. A quoted `--search` breaks on the quotes
+            # inside the title and files a duplicate (EISS #1760).
+            export title
+            existing=$(gh issue list --repo "$GITHUB_REPOSITORY" \
+              --state open --label automated --limit 100 \
+              --json number,title \
+              --jq 'map(select(.title == env.title))[0].number // empty')
 
-          if [ -n "$existing" ]; then
-            gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" \
-              --body "Failed again: ${RUN_URL} (attempt ${RUN_ATTEMPT}, started ${RUN_STARTED})."
-            echo "Threaded onto existing issue #$existing"
-          else
-            # If an assignee ever loses access, still file the issue unassigned.
-            create() {
-              gh issue create --repo "$GITHUB_REPOSITORY" \
-                --title "$title" --body "$body" \
-                --label automated --label bug \
-                --milestone "Backlog — Under watch" "$@"
-            }
-            create --assignee "$ALARM_ASSIGNEES" || create
-            echo "Opened a new alarm issue"
-          fi
+            if [ -n "$existing" ]; then
+              # The sweep's window overlaps the previous day's, and a startup
+              # failure may already have come in through workflow_run.
+              if gh issue view "$existing" --repo "$GITHUB_REPOSITORY" --comments \
+                   --json body,comments --jq '[.body, .comments[].body] | join("\n")' \
+                   | grep -qF "$RUN_URL"; then
+                echo "Already on #$existing: $RUN_URL"
+                continue
+              fi
+              gh issue comment "$existing" --repo "$GITHUB_REPOSITORY" \
+                --body "Failed again: ${RUN_URL} (attempt ${RUN_ATTEMPT}, started ${RUN_STARTED})."
+              echo "Threaded onto existing issue #$existing"
+            else
+              # If an assignee ever loses access, still file the issue unassigned.
+              create() {
+                gh issue create --repo "$GITHUB_REPOSITORY" \
+                  --title "$title" --body "$body" \
+                  --label automated --label bug \
+                  --milestone "Backlog — Under watch" "$@"
+              }
+              create --assignee "$ALARM_ASSIGNEES" || create
+              echo "Opened a new alarm issue"
+            fi
+          done <<< "$runs"
