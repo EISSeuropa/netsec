@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-11-29T14:16:16+00:00",
+  "generated_at": "2026-12-06T14:26:21+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-11-29T14:16:16+00:00"
+    "last_synced": "2026-12-06T14:26:21+00:00"
   },
   "members": [
     {
@@ -6776,12 +6776,154 @@
         "Cyber and emerging technology",
         "Strategy and deterrence"
       ]
+    },
+    {
+      "id": "imdad-ullah",
+      "name": "Dr Imdad Ullah",
+      "country": "Germany",
+      "country_code": "de",
+      "affiliation": "ReDI School of Digital Integration, Hamburg",
+      "position": "Guest Lecturer",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Eastern neighbours / Russia"
+      ],
+      "wg_leadership": {},
+      "bio": "I hold a PhD in Political Science with a specialization in War Studies from the University of Erfurt, and completed further training in Data Science at the ReDI School of Digital Integration, where I also teach as a guest lecturer. My current research focuses on Russian challenges to European security, drone warfare, and the changing character of warfare.",
+      "keywords": [
+        "European Security",
+        "Drone Warfare",
+        "Changing Character of Warfare"
+      ],
+      "email": "imdad.ullah@outlook.de",
+      "website": "",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/ullah-ph-d/",
+      "twitter": "",
+      "bluesky": "https://bsky.app/profile/uimdad.bsky.social",
+      "mastodon": "",
+      "photo": "assets/images/people/imdad-ullah.jpg",
+      "source": "form",
+      "photo_source_sha256": "d47ffd4d1c17282122d8daa88180a626778f9ed9d1d9994f19d792b990f53966",
+      "joined": "2026-12-06",
+      "canonical_keywords": [
+        "Changing character of warfare",
+        "Drone warfare",
+        "European security"
+      ],
+      "themes": [
+        "European and transatlantic security order",
+        "War, military history and armed conflict"
+      ]
+    },
+    {
+      "id": "maximilian",
+      "name": "Mr Maximilian",
+      "country": "France",
+      "country_code": "fr",
+      "affiliation": "SciencesPo Paris, Center for International Studies (CERI)",
+      "position": "PhD Candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Asia",
+        "Europe",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Maximilian Reinold is a PhD candidate at the Centre for International Studies (CERI) at Sciences Po Paris. His research focuses on maritime security, international order, and regional security cooperation in the Indo-Pacific.\n\nHis doctoral thesis examines the expansion and diversification of maritime security cooperation in the Indo-Pacific between 2000 and 2024, particularly in the context of great-power competition and changes in regional maritime order. Drawing on the English School of International Relations, his research combines network analysis and qualitative methods to study joint naval exercises, arms transfers, maritime capacity building, and regional maritime security forums. His other research interests include European security engagement in the Indo-Pacific, naval diplomacy, and the relationship between maritime power, international norms, and security cooperation.\n\nIn 2025, he was a Visiting Research Fellow at the S. Rajaratnam School of International Studies (RSIS) at Nanyang Technological University in Singapore. He previously contributed to a research project under NATO’s Science for Peace and Security Programme on regional security architectures and European and NATO engagement in the Indo-Pacific. Between 2023 and 2025, he taught political science at Sciences Po.\n\nHe has previously worked at the German Federal Academy for Security Policy, the German Federal Foreign Office, and the Konrad Adenauer Foundation in Mongolia. He holds a European Master in Global Studies from the Universities of Leipzig and Vienna and a Bachelor’s degree in Political Science from the University of Hamburg.",
+      "keywords": [
+        "maritime security",
+        "ocean governance",
+        "security cooperation",
+        "order",
+        "Indo-Pacific"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/maximilian-reinold-a59109175/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/maximilian.jpg",
+      "source": "form",
+      "photo_source_sha256": "4d264a5f2af24cb027a5b0410fc41204aac91761db464149f5ef02b063427241",
+      "joined": "2026-12-06",
+      "canonical_keywords": [
+        "Indo-Pacific",
+        "Maritime security",
+        "Ocean governance",
+        "Order",
+        "Security cooperation"
+      ],
+      "themes": [
+        "Foreign policy and diplomacy",
+        "Transnational and human security"
+      ]
+    },
+    {
+      "id": "milan-hiber",
+      "name": "Mr Milan Hiber",
+      "country": "Serbia",
+      "country_code": "rs",
+      "affiliation": "University of Belgrade, Faculty of Political Science",
+      "position": "PhD student, Teaching associate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Western Balkans",
+        "Global and cross-regional",
+        "The Americas"
+      ],
+      "wg_leadership": {},
+      "bio": "Early-Career researcher focusing on the interaction between securitization and populism. My MA thesis, titled 'Populism and the Securitization of the Academic Community: A Comparative Case Study of the United States and Serbia' analyzed this interaction and its effect on securitization of academia. \nAs a teaching associate at the Faculty of Political Science, I help teach two courses: Security of Serbia, and Intro to Security Studies.\nI also work at the Belgrade Open School civil society organization, where I work on the \"Civil Society for Advancing Serbia's Accession to the European Union – Europe ASAP\" project, as well as helping conduct the \"Future Studies\" advanced undergraduate program.",
+      "keywords": [
+        "Securitization",
+        "Populism",
+        "Populist securitization",
+        "Security Studies"
+      ],
+      "email": "milan.hiber@gmail.com",
+      "website": "",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/milan-hiber/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-06",
+      "canonical_keywords": [
+        "Populism",
+        "Populist securitisation",
+        "Securitisation",
+        "Security studies"
+      ],
+      "themes": [
+        "Democracy, governance and political change",
+        "Disciplines, theory and methods",
+        "Security and defence"
+      ]
     }
   ],
   "keyword_aggregate": [
     {
       "keyword": "European security",
-      "count": 15
+      "count": 16
     },
     {
       "keyword": "Cybersecurity",
@@ -6809,6 +6951,14 @@
     },
     {
       "keyword": "International security",
+      "count": 6
+    },
+    {
+      "keyword": "Maritime security",
+      "count": 6
+    },
+    {
+      "keyword": "Security studies",
       "count": 6
     },
     {
@@ -6848,15 +6998,7 @@
       "count": 5
     },
     {
-      "keyword": "Maritime security",
-      "count": 5
-    },
-    {
       "keyword": "Ontological security",
-      "count": 5
-    },
-    {
-      "keyword": "Security studies",
       "count": 5
     },
     {
@@ -6877,6 +7019,10 @@
     },
     {
       "keyword": "NATO",
+      "count": 4
+    },
+    {
+      "keyword": "Securitisation",
       "count": 4
     },
     {
@@ -6921,10 +7067,6 @@
     },
     {
       "keyword": "Regionalism",
-      "count": 3
-    },
-    {
-      "keyword": "Securitisation",
       "count": 3
     },
     {
@@ -7060,6 +7202,10 @@
       "count": 2
     },
     {
+      "keyword": "Populism",
+      "count": 2
+    },
+    {
       "keyword": "Russian foreign policy",
       "count": 2
     },
@@ -7177,6 +7323,10 @@
     },
     {
       "keyword": "Capability planning",
+      "count": 1
+    },
+    {
+      "keyword": "Changing character of warfare",
       "count": 1
     },
     {
@@ -7384,6 +7534,10 @@
       "count": 1
     },
     {
+      "keyword": "Drone warfare",
+      "count": 1
+    },
+    {
       "keyword": "Drones",
       "count": 1
     },
@@ -7553,6 +7707,10 @@
     },
     {
       "keyword": "Indian foreign policy",
+      "count": 1
+    },
+    {
+      "keyword": "Indo-Pacific",
       "count": 1
     },
     {
@@ -7764,6 +7922,14 @@
       "count": 1
     },
     {
+      "keyword": "Ocean governance",
+      "count": 1
+    },
+    {
+      "keyword": "Order",
+      "count": 1
+    },
+    {
       "keyword": "Organisation studies",
       "count": 1
     },
@@ -7832,7 +7998,7 @@
       "count": 1
     },
     {
-      "keyword": "Populism",
+      "keyword": "Populist securitisation",
       "count": 1
     },
     {
@@ -7965,6 +8131,10 @@
     },
     {
       "keyword": "Security and space",
+      "count": 1
+    },
+    {
+      "keyword": "Security cooperation",
       "count": 1
     },
     {
@@ -8167,23 +8337,23 @@
     },
     {
       "theme": "Foreign policy and diplomacy",
-      "count": 41
+      "count": 42
     },
     {
       "theme": "Security and defence",
-      "count": 39
+      "count": 40
     },
     {
       "theme": "Disciplines, theory and methods",
-      "count": 36
+      "count": 37
     },
     {
       "theme": "Transnational and human security",
-      "count": 29
+      "count": 30
     },
     {
       "theme": "European and transatlantic security order",
-      "count": 25
+      "count": 26
     },
     {
       "theme": "Strategy and deterrence",
@@ -8191,7 +8361,7 @@
     },
     {
       "theme": "War, military history and armed conflict",
-      "count": 22
+      "count": 23
     },
     {
       "theme": "Intelligence, information and influence",
@@ -8210,12 +8380,12 @@
       "count": 13
     },
     {
-      "theme": "Identity, narratives and ideational security",
+      "theme": "Democracy, governance and political change",
       "count": 9
     },
     {
-      "theme": "Democracy, governance and political change",
-      "count": 8
+      "theme": "Identity, narratives and ideational security",
+      "count": 9
     },
     {
       "theme": "Peace, mediation and reconciliation",
@@ -8254,6 +8424,7 @@
     "Business and human rights": "Transnational and human security",
     "CSDP": "EU, UN and other international organisations",
     "Capability planning": "Security and defence",
+    "Changing character of warfare": "War, military history and armed conflict",
     "China–middle east": "Security and defence",
     "Chinese foreign policy": "Foreign policy and diplomacy",
     "Cities": "War, military history and armed conflict",
@@ -8322,6 +8493,7 @@
     "Distributed intelligence": "Cyber and emerging technology",
     "Divided nation": "Peace, mediation and reconciliation",
     "Domestic politics of foreign and security policy": "Foreign policy and diplomacy",
+    "Drone warfare": "War, military history and armed conflict",
     "Drones": "Cyber and emerging technology",
     "Dual use technologies": "Cyber and emerging technology",
     "EU": "EU, UN and other international organisations",
@@ -8504,6 +8676,7 @@
     "Security": "Security and defence",
     "Security and defence": "Security and defence",
     "Security and space": "Security and defence",
+    "Security cooperation": "Foreign policy and diplomacy",
     "Security knowledge": "Disciplines, theory and methods",
     "Security politics": "Security and defence",
     "Security practices": "Disciplines, theory and methods",
@@ -8562,23 +8735,23 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 90
+      "count": 93
     },
     {
       "region": "Global and cross-regional",
-      "count": 67
+      "count": 69
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 33
+      "count": 34
     },
     {
       "region": "Europe - Western Balkans",
-      "count": 31
+      "count": 32
     },
     {
       "region": "The Americas",
-      "count": 24
+      "count": 25
     },
     {
       "region": "Middle East and North Africa",
@@ -8586,7 +8759,7 @@
     },
     {
       "region": "Asia",
-      "count": 18
+      "count": 19
     },
     {
       "region": "Africa",
