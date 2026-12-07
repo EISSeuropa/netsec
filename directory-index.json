@@ -2,7 +2,7 @@
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
   "generated_at": "2026-12-07T18:23:37+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 147,
+  "count": 146,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -1059,17 +1059,6 @@
       "role": null,
       "affiliation": "University of Genoa",
       "photo": "https://netsec-cost.eu/assets/images/people/mattia-sguazzini.jpg"
-    },
-    {
-      "name": "Mr Maximilian",
-      "name_key": null,
-      "aliases": [],
-      "slug": "maximilian",
-      "url": "https://netsec-cost.eu/people/maximilian.html",
-      "orcid": null,
-      "role": null,
-      "affiliation": "SciencesPo Paris, Center for International Studies (CERI)",
-      "photo": "https://netsec-cost.eu/assets/images/people/maximilian.jpg"
     },
     {
       "name": "Mr Maximilian Reinold",
