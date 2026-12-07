@@ -175,6 +175,7 @@ maintainer-facing audience.
 
 #### Fixed
 
+- The Directory places 22 more research keywords. Eleven join a research theme, among them Terrorism under Transnational and human security and Trusted computing under Cyber and emerging technology. Six fold into an existing keyword, such as Euroepan security into European security and Order into International order. China, Moldova, Transnistria, South Asia and Indo-Pacific leave the keywords, as the research regions already cover them (#2302).
 - A failure on one network no longer stops a news post on the other: when Bluesky or LinkedIn fails, the other still posts, and the next approved run retries only the one that failed. Before, the first failure ended the run.
 - The LinkedIn post and Bluesky post boxes of the News item form show as code blocks in the issue, so a tag such as `@EISS` no longer notifies a GitHub user of that name. The robot reads the text inside the block.
 - The v1.16.0 roadmap card links to its release notes, reads as shipped on the French page, and has a French and German title and summary.
