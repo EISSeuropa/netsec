@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T17:56:35+00:00",
+  "generated_at": "2026-12-07T18:23:37+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-07T17:56:35+00:00"
+    "last_synced": "2026-12-07T18:23:37+00:00"
   },
   "members": [
     {
@@ -6503,10 +6503,12 @@
         "Armed conflict",
         "Civil preparedness",
         "Civil protection",
-        "Euroepan security"
+        "European security"
       ],
       "themes": [
-        "Crisis management and critical systems resilience"
+        "Crisis management and critical systems resilience",
+        "European and transatlantic security order",
+        "War, military history and armed conflict"
       ]
     },
     {
@@ -6545,9 +6547,13 @@
       "photo_source_sha256": "089f0c2d9f8a6d59e314839bf6187ec1105cfc6b0b395f3512e9c01f67ae40cb",
       "joined": "2026-11-25",
       "canonical_keywords": [
-        "Counterinsurgency",
+        "Counter-insurgency",
         "Insurgency",
         "Terrorism"
+      ],
+      "themes": [
+        "Transnational and human security",
+        "War, military history and armed conflict"
       ]
     },
     {
@@ -6586,15 +6592,14 @@
       "photo_source_sha256": "22adbca5e6e199b28b97799832ce7ebe3a2d789b615ec80d4c18a56e771f972b",
       "joined": "2026-11-26",
       "canonical_keywords": [
+        "Black Sea security",
         "EU enlargement",
-        "European security",
-        "Moldova",
-        "Russia’s geopolitics in the black sea region",
-        "Transnistria"
+        "European security"
       ],
       "themes": [
         "EU, UN and other international organisations",
-        "European and transatlantic security order"
+        "European and transatlantic security order",
+        "Security and defence"
       ]
     },
     {
@@ -6634,10 +6639,13 @@
       "photo_source_sha256": "21e46a6d277b17d40c092e9adfd8c75f12463a47a6091e2feebfb8a0d0d09d09",
       "joined": "2026-11-26",
       "canonical_keywords": [
-        "Insurgents",
+        "Insurgency",
         "Rebels",
-        "South Asia",
         "Terrorism"
+      ],
+      "themes": [
+        "Transnational and human security",
+        "War, military history and armed conflict"
       ]
     },
     {
@@ -6679,12 +6687,13 @@
       "canonical_keywords": [
         "EU foreign policy",
         "European security",
-        "Russian-ukrainian war",
+        "Russia-Ukraine war",
         "Ukraine's foreign policy"
       ],
       "themes": [
         "European and transatlantic security order",
-        "Foreign policy and diplomacy"
+        "Foreign policy and diplomacy",
+        "War, military history and armed conflict"
       ]
     },
     {
@@ -6769,7 +6778,6 @@
       "photo_source_sha256": "1b95d5ce7d8a25271c0dd646d2c145885302f8ab55c2538daffc0701c228209c",
       "joined": "2026-11-29",
       "canonical_keywords": [
-        "China",
         "Digital sovereignty",
         "Grand strategy",
         "Submarine cables",
@@ -6914,13 +6922,14 @@
       "photo_source_sha256": "4d264a5f2af24cb027a5b0410fc41204aac91761db464149f5ef02b063427241",
       "joined": "2026-12-07",
       "canonical_keywords": [
-        "Indo-Pacific",
+        "International order",
         "Maritime security",
         "Ocean governance",
-        "Order",
         "Security cooperation"
       ],
       "themes": [
+        "Disciplines, theory and methods",
+        "EU, UN and other international organisations",
         "Foreign policy and diplomacy",
         "Transnational and human security"
       ]
@@ -6972,12 +6981,63 @@
         "Disciplines, theory and methods",
         "Security and defence"
       ]
+    },
+    {
+      "id": "maximilian-reinold",
+      "name": "Mr Maximilian Reinold",
+      "country": "France",
+      "country_code": "fr",
+      "affiliation": "SciencesPo Paris, Center for International Studies (CERI)",
+      "position": "PhD Candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Asia",
+        "Europe",
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Maximilian Reinold is a PhD candidate at the Centre for International Studies (CERI) at Sciences Po Paris. His research focuses on maritime security, international order, and regional security cooperation in the Indo-Pacific.\n\nHis doctoral thesis examines the expansion and diversification of maritime security cooperation in the Indo-Pacific between 2000 and 2024, particularly in the context of great-power competition and changes in regional maritime order. Drawing on the English School of International Relations, his research combines network analysis and qualitative methods to study joint naval exercises, arms transfers, maritime capacity building, and regional maritime security forums. His other research interests include European security engagement in the Indo-Pacific, naval diplomacy, and the relationship between maritime power, international norms, and security cooperation.\n\nIn 2025, he was a Visiting Research Fellow at the S. Rajaratnam School of International Studies (RSIS) at Nanyang Technological University in Singapore. He previously contributed to a research project under NATO’s Science for Peace and Security Programme on regional security architectures and European and NATO engagement in the Indo-Pacific. Between 2023 and 2025, he taught political science at Sciences Po.\n\nHe has previously worked at the German Federal Academy for Security Policy, the German Federal Foreign Office, and the Konrad Adenauer Foundation in Mongolia. He holds a European Master in Global Studies from the Universities of Leipzig and Vienna and a Bachelor’s degree in Political Science from the University of Hamburg.",
+      "keywords": [
+        "maritime security",
+        "ocean governance",
+        "security cooperation",
+        "order",
+        "Indo-Pacific"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/maximilian-reinold-a59109175/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/maximilian-reinold.jpg",
+      "source": "form",
+      "photo_source_sha256": "4d264a5f2af24cb027a5b0410fc41204aac91761db464149f5ef02b063427241",
+      "joined": "2026-12-07",
+      "canonical_keywords": [
+        "International order",
+        "Maritime security",
+        "Ocean governance",
+        "Security cooperation"
+      ],
+      "themes": [
+        "Disciplines, theory and methods",
+        "EU, UN and other international organisations",
+        "Foreign policy and diplomacy",
+        "Transnational and human security"
+      ]
     }
   ],
   "keyword_aggregate": [
     {
       "keyword": "European security",
-      "count": 17
+      "count": 18
     },
     {
       "keyword": "Cybersecurity",
@@ -6996,6 +7056,10 @@
       "count": 7
     },
     {
+      "keyword": "Maritime security",
+      "count": 7
+    },
+    {
       "keyword": "Strategy",
       "count": 7
     },
@@ -7005,10 +7069,6 @@
     },
     {
       "keyword": "International security",
-      "count": 6
-    },
-    {
-      "keyword": "Maritime security",
       "count": 6
     },
     {
@@ -7120,6 +7180,10 @@
       "count": 3
     },
     {
+      "keyword": "International order",
+      "count": 3
+    },
+    {
       "keyword": "Multilateralism",
       "count": 3
     },
@@ -7144,6 +7208,10 @@
       "count": 3
     },
     {
+      "keyword": "Black Sea security",
+      "count": 2
+    },
+    {
       "keyword": "Civil protection",
       "count": 2
     },
@@ -7161,6 +7229,10 @@
     },
     {
       "keyword": "Conflict studies",
+      "count": 2
+    },
+    {
+      "keyword": "Counter-insurgency",
       "count": 2
     },
     {
@@ -7228,6 +7300,10 @@
       "count": 2
     },
     {
+      "keyword": "Insurgency",
+      "count": 2
+    },
+    {
       "keyword": "International humanitarian law",
       "count": 2
     },
@@ -7260,6 +7336,10 @@
       "count": 2
     },
     {
+      "keyword": "Ocean governance",
+      "count": 2
+    },
+    {
       "keyword": "Political psychology",
       "count": 2
     },
@@ -7272,11 +7352,19 @@
       "count": 2
     },
     {
+      "keyword": "Russia-Ukraine war",
+      "count": 2
+    },
+    {
       "keyword": "Russian foreign policy",
       "count": 2
     },
     {
       "keyword": "Security and defence",
+      "count": 2
+    },
+    {
+      "keyword": "Security cooperation",
       "count": 2
     },
     {
@@ -7368,10 +7456,6 @@
       "count": 1
     },
     {
-      "keyword": "Black Sea security",
-      "count": 1
-    },
-    {
       "keyword": "Border and maritime security",
       "count": 1
     },
@@ -7393,10 +7477,6 @@
     },
     {
       "keyword": "Changing character of warfare",
-      "count": 1
-    },
-    {
-      "keyword": "China",
       "count": 1
     },
     {
@@ -7452,15 +7532,7 @@
       "count": 1
     },
     {
-      "keyword": "Counter-insurgency",
-      "count": 1
-    },
-    {
       "keyword": "Counter-UAV detection",
-      "count": 1
-    },
-    {
-      "keyword": "Counterinsurgency",
       "count": 1
     },
     {
@@ -7656,10 +7728,6 @@
       "count": 1
     },
     {
-      "keyword": "Euroepan security",
-      "count": 1
-    },
-    {
       "keyword": "European defence",
       "count": 1
     },
@@ -7768,10 +7836,6 @@
       "count": 1
     },
     {
-      "keyword": "Indo-Pacific",
-      "count": 1
-    },
-    {
       "keyword": "Industrial policy",
       "count": 1
     },
@@ -7804,19 +7868,7 @@
       "count": 1
     },
     {
-      "keyword": "Insurgency",
-      "count": 1
-    },
-    {
-      "keyword": "Insurgents",
-      "count": 1
-    },
-    {
       "keyword": "International jurisprudence",
-      "count": 1
-    },
-    {
-      "keyword": "International order",
       "count": 1
     },
     {
@@ -7932,10 +7984,6 @@
       "count": 1
     },
     {
-      "keyword": "Moldova",
-      "count": 1
-    },
-    {
       "keyword": "Narratives",
       "count": 1
     },
@@ -7973,14 +8021,6 @@
     },
     {
       "keyword": "Nuclear weapons",
-      "count": 1
-    },
-    {
-      "keyword": "Ocean governance",
-      "count": 1
-    },
-    {
-      "keyword": "Order",
       "count": 1
     },
     {
@@ -8156,18 +8196,6 @@
       "count": 1
     },
     {
-      "keyword": "Russia-Ukraine war",
-      "count": 1
-    },
-    {
-      "keyword": "Russian-ukrainian war",
-      "count": 1
-    },
-    {
-      "keyword": "Russia’s geopolitics in the black sea region",
-      "count": 1
-    },
-    {
       "keyword": "Scenario foresight and planning",
       "count": 1
     },
@@ -8181,10 +8209,6 @@
     },
     {
       "keyword": "Security and space",
-      "count": 1
-    },
-    {
-      "keyword": "Security cooperation",
       "count": 1
     },
     {
@@ -8260,10 +8284,6 @@
       "count": 1
     },
     {
-      "keyword": "South Asia",
-      "count": 1
-    },
-    {
       "keyword": "Space security",
       "count": 1
     },
@@ -8336,10 +8356,6 @@
       "count": 1
     },
     {
-      "keyword": "Transnistria",
-      "count": 1
-    },
-    {
       "keyword": "Trusted computing",
       "count": 1
     },
@@ -8382,27 +8398,31 @@
   ],
   "theme_aggregate": [
     {
+      "theme": "Foreign policy and diplomacy",
+      "count": 43
+    },
+    {
       "theme": "Cyber and emerging technology",
       "count": 42
     },
     {
-      "theme": "Foreign policy and diplomacy",
+      "theme": "Security and defence",
       "count": 42
     },
     {
-      "theme": "Security and defence",
-      "count": 41
-    },
-    {
       "theme": "Disciplines, theory and methods",
-      "count": 37
+      "count": 39
     },
     {
       "theme": "Transnational and human security",
-      "count": 30
+      "count": 33
     },
     {
       "theme": "European and transatlantic security order",
+      "count": 28
+    },
+    {
+      "theme": "War, military history and armed conflict",
       "count": 27
     },
     {
@@ -8410,19 +8430,15 @@
       "count": 25
     },
     {
-      "theme": "War, military history and armed conflict",
-      "count": 23
-    },
-    {
       "theme": "Intelligence, information and influence",
       "count": 18
     },
     {
-      "theme": "Crisis management and critical systems resilience",
-      "count": 14
+      "theme": "EU, UN and other international organisations",
+      "count": 16
     },
     {
-      "theme": "EU, UN and other international organisations",
+      "theme": "Crisis management and critical systems resilience",
       "count": 14
     },
     {
@@ -8463,6 +8479,7 @@
     "Alliance politics": "European and transatlantic security order",
     "Arctic security": "Security and defence",
     "Arctic security/governance": "Security and defence",
+    "Armed conflict": "War, military history and armed conflict",
     "Arms control": "Strategy and deterrence",
     "Assassination": "War, military history and armed conflict",
     "Autocratisation": "Democracy, governance and political change",
@@ -8479,6 +8496,7 @@
     "Chinese foreign policy": "Foreign policy and diplomacy",
     "Cities": "War, military history and armed conflict",
     "Civil defence": "Crisis management and critical systems resilience",
+    "Civil preparedness": "Crisis management and critical systems resilience",
     "Civil protection": "Crisis management and critical systems resilience",
     "Civil wars": "War, military history and armed conflict",
     "Civil-military relations": "Security and defence",
@@ -8615,6 +8633,7 @@
     "Information manipulation": "Intelligence, information and influence",
     "Information security": "Cyber and emerging technology",
     "Infrastructure": "Cyber and emerging technology",
+    "Insurgency": "War, military history and armed conflict",
     "Intelligence studies": "Intelligence, information and influence",
     "International humanitarian law": "Transnational and human security",
     "International jurisprudence": "Transnational and human security",
@@ -8672,6 +8691,7 @@
     "Nuclear strategy": "Strategy and deterrence",
     "Nuclear weapons": "Strategy and deterrence",
     "OSINT": "Intelligence, information and influence",
+    "Ocean governance": "EU, UN and other international organisations",
     "Ontological security": "Identity, narratives and ideational security",
     "Organisation studies": "Disciplines, theory and methods",
     "Peace": "Peace, mediation and reconciliation",
@@ -8691,6 +8711,7 @@
     "Political psychology": "Political psychology, public opinion and decision-making",
     "Political violence": "War, military history and armed conflict",
     "Populism": "Democracy, governance and political change",
+    "Populist securitisation": "Democracy, governance and political change",
     "Positive peace": "Peace, mediation and reconciliation",
     "Post-Cold War international relations": "Disciplines, theory and methods",
     "Postcolonial IR": "Disciplines, theory and methods",
@@ -8703,12 +8724,14 @@
     "Public-private ecosystems": "Economic security and geoeconomics",
     "Radical uncertainty": "Disciplines, theory and methods",
     "Realism": "Disciplines, theory and methods",
+    "Rebels": "War, military history and armed conflict",
     "Regional cooperation": "Foreign policy and diplomacy",
     "Regional development": "Democracy, governance and political change",
     "Regional security": "Security and defence",
     "Regional security cooperation and governance": "Foreign policy and diplomacy",
     "Regionalism": "Foreign policy and diplomacy",
     "Religion": "Identity, narratives and ideational security",
+    "Remote attestation": "Cyber and emerging technology",
     "Requirements": "Cyber and emerging technology",
     "Research ethics": "Disciplines, theory and methods",
     "Research methods": "Disciplines, theory and methods",
@@ -8754,11 +8777,13 @@
     "Strategic thinking": "Strategy and deterrence",
     "Strategy": "Strategy and deterrence",
     "Strategy and deterrence": "Strategy and deterrence",
+    "Submarine cables": "Cyber and emerging technology",
     "Subversion": "Intelligence, information and influence",
     "Surveillance": "Intelligence, information and influence",
     "Systems resilience": "Crisis management and critical systems resilience",
     "Technology spillovers": "Cyber and emerging technology",
     "Technology strategy": "Strategy and deterrence",
+    "Terrorism": "Transnational and human security",
     "Terrorism and political violence": "War, military history and armed conflict",
     "Text as data": "Disciplines, theory and methods",
     "Theory": "Disciplines, theory and methods",
@@ -8770,6 +8795,7 @@
     "Transitional justice": "Peace, mediation and reconciliation",
     "Transnational and human security": "Transnational and human security",
     "Transnational criminal organisations (TCOs)": "Transnational and human security",
+    "Trusted computing": "Cyber and emerging technology",
     "Trustworthy AI": "Cyber and emerging technology",
     "Turkish foreign policy": "Foreign policy and diplomacy",
     "UN": "EU, UN and other international organisations",
@@ -8779,16 +8805,17 @@
     "Unification": "Peace, mediation and reconciliation",
     "Violence and restraint": "Transnational and human security",
     "Visual threat detection": "Cyber and emerging technology",
+    "Vulnerability analysis": "Cyber and emerging technology",
     "War": "War, military history and armed conflict"
   },
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 94
+      "count": 95
     },
     {
       "region": "Global and cross-regional",
-      "count": 71
+      "count": 72
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
@@ -8808,7 +8835,7 @@
     },
     {
       "region": "Asia",
-      "count": 19
+      "count": 20
     },
     {
       "region": "Africa",
