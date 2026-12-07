@@ -4,8 +4,47 @@
   "channelDescription": "Announcements, calls, and milestones from the COST Action CA24154 (NetSec).",
   "channelLink": "https://netsec-cost.eu/#news",
   "channelLanguage": "en-GB",
-  "lastBuildDate": "2026-11-18T12:00:00+01:00",
+  "lastBuildDate": "2026-12-07T12:00:00+01:00",
   "items": [
+    {
+      "id": "policy-brief-no-1-2026-strategy-beyond-rearmament-2026-12",
+      "type": "publication",
+      "pubDate": "2026-12-07T12:00:00+01:00",
+      "displayDate": {
+        "en": "7 December 2026",
+        "fr": "7 décembre 2026",
+        "de": "7. Dezember 2026"
+      },
+      "title": {
+        "en": "Policy Brief No. 1/2026: Strategy Beyond Rearmament",
+        "fr": "Note politique n° 1/2026 : Strategy Beyond Rearmament",
+        "de": "Policy Brief Nr. 1/2026: Strategy Beyond Rearmament"
+      },
+      "summary": {
+        "en": "Our first policy brief, by John Helferich, Eliza Gheorghe and Tim Sweijs, draws on the Working Group 2 policy workshop at Bilkent University, Ankara, on 13 September 2026. It is open access on Zenodo.",
+        "fr": "Notre première note politique, rédigée par John Helferich, Eliza Gheorghe et Tim Sweijs, s'appuie sur l'atelier politique du groupe de travail 2 tenu à l'Université Bilkent, à Ankara, le 13 septembre 2026. Elle est en accès ouvert sur Zenodo.",
+        "de": "Unser erster Policy Brief von John Helferich, Eliza Gheorghe und Tim Sweijs beruht auf dem Policy-Workshop der Arbeitsgruppe 2 an der Bilkent-Universität in Ankara am 13. September 2026. Er ist auf Zenodo frei zugänglich."
+      },
+      "body": {
+        "en": "NetSec has published its first policy brief, \"Strategy Beyond Rearmament: Aligning Deterrence and Diplomacy in a Fragmented Security Order\", by John Helferich (University of Oxford), Eliza Gheorghe (Bilkent University) and Tim Sweijs (The Hague Centre for Strategic Studies). The brief draws on the Working Group 2 policy workshop \"Great Power Politics and the Future of Alliances\", held at Bilkent University in Ankara on 13 September 2026. It makes four recommendations for European policymakers: complement defence investment with integrated deterrence planning, strengthen differentiated security partnerships in Europe's neighbourhood, re-establish targeted mechanisms for arms control and crisis communication, and invest in Europe's strategic knowledge base. The brief is the first of the Action's policy briefs (deliverable D6). It is open access on Zenodo under a CC BY 4.0 licence, with the DOI 10.5281/zenodo.24949673.",
+        "fr": "NetSec publie sa première note politique, « Strategy Beyond Rearmament: Aligning Deterrence and Diplomacy in a Fragmented Security Order », rédigée par John Helferich (Université d'Oxford), Eliza Gheorghe (Université Bilkent) et Tim Sweijs (The Hague Centre for Strategic Studies). La note s'appuie sur l'atelier politique du groupe de travail 2 « Great Power Politics and the Future of Alliances », tenu à l'Université Bilkent à Ankara le 13 septembre 2026. Elle formule quatre recommandations à l'intention des décideurs européens : compléter l'investissement de défense par une planification intégrée de la dissuasion, renforcer des partenariats de sécurité différenciés dans le voisinage de l'Europe, rétablir des mécanismes ciblés de maîtrise des armements et de communication de crise, et investir dans la base de connaissances stratégiques de l'Europe. Il s'agit de la première des notes politiques de l'Action (livrable D6). Elle est en accès ouvert sur Zenodo sous licence CC BY 4.0, avec le DOI 10.5281/zenodo.24949673.",
+        "de": "NetSec hat seinen ersten Policy Brief veröffentlicht: „Strategy Beyond Rearmament: Aligning Deterrence and Diplomacy in a Fragmented Security Order“ von John Helferich (University of Oxford), Eliza Gheorghe (Bilkent-Universität) und Tim Sweijs (The Hague Centre for Strategic Studies). Der Brief beruht auf dem Policy-Workshop der Arbeitsgruppe 2 „Great Power Politics and the Future of Alliances“, der am 13. September 2026 an der Bilkent-Universität in Ankara stattfand. Er gibt vier Empfehlungen für europäische Entscheidungsträger: Verteidigungsinvestitionen durch eine integrierte Abschreckungsplanung ergänzen, differenzierte Sicherheitspartnerschaften in der Nachbarschaft Europas stärken, gezielte Mechanismen für Rüstungskontrolle und Krisenkommunikation wiederherstellen und in Europas strategische Wissensbasis investieren. Es ist der erste Policy Brief der Aktion (Deliverable D6). Er ist auf Zenodo unter einer CC-BY-4.0-Lizenz frei zugänglich, mit dem DOI 10.5281/zenodo.24949673."
+      },
+      "wg": 2,
+      "cta": {
+        "href": "https://doi.org/10.5281/zenodo.24949673",
+        "external": true,
+        "i18n": {
+          "en": "Read more →",
+          "fr": "En savoir plus →",
+          "de": "Mehr erfahren →"
+        }
+      },
+      "posts": {
+        "linkedin": "We have published the first NetSec policy brief: \"Strategy Beyond Rearmament: Aligning Deterrence and Diplomacy in a Fragmented Security Order\".\n\nJohn Helferich (University of Oxford), Eliza Gheorghe (Bilkent University) and Tim Sweijs (The Hague Centre for Strategic Studies) draw on the Working Group 2 policy workshop held at Bilkent University in Ankara on 13 September 2026.\n\nTheir four recommendations for European policymakers:\n1. Complement defence investment with integrated deterrence planning.\n2. Strengthen differentiated security partnerships in Europe's neighbourhood.\n3. Re-establish targeted mechanisms for arms control and crisis communication.\n4. Invest in Europe's strategic knowledge base.\n\nPolicy Brief No. 1/2026 of COST Action CA24154, funded by @COST. Read it open access on Zenodo.\n\n#EuropeanSecurity #Deterrence #SecurityStudies",
+        "bluesky": "Our first policy brief is out. John Helferich, Eliza Gheorghe and Tim Sweijs set out four recommendations to align deterrence and diplomacy in Europe, drawn from our policy workshop in Ankara. Open access on Zenodo."
+      }
+    },
     {
       "id": "essc-2027-the-call-for-panels-and-papers-is-open-2026-11",
       "type": "call",

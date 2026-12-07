@@ -231,15 +231,15 @@
     "about.html": {
       "fr": {
         "file": "about.fr.html",
-        "source_sha1": "857ccf2ddafdc13ca00dfb1c1a3fb23e271b7930",
-        "translated_on": "2026-11-17",
+        "source_sha1": "d5fafd4ed0f68b0206456b36b65e5385d5ffe1eb",
+        "translated_on": "2026-12-07",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "about.de.html",
-        "source_sha1": "857ccf2ddafdc13ca00dfb1c1a3fb23e271b7930",
-        "translated_on": "2026-11-17",
+        "source_sha1": "d5fafd4ed0f68b0206456b36b65e5385d5ffe1eb",
+        "translated_on": "2026-12-07",
         "status": "beta",
         "reviewed_by": null
       }
@@ -247,15 +247,15 @@
     "outputs.html": {
       "fr": {
         "file": "outputs.fr.html",
-        "source_sha1": "59fe67777d00f335420418a1a13209f508defa43",
-        "translated_on": "2026-11-15",
+        "source_sha1": "3d4e88b8b028d1e8e03b23acbfddf3e8a8a4fda7",
+        "translated_on": "2026-12-07",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "outputs.de.html",
-        "source_sha1": "59fe67777d00f335420418a1a13209f508defa43",
-        "translated_on": "2026-11-15",
+        "source_sha1": "3d4e88b8b028d1e8e03b23acbfddf3e8a8a4fda7",
+        "translated_on": "2026-12-07",
         "status": "beta",
         "reviewed_by": null
       }

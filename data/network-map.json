@@ -4,7 +4,7 @@
     "working_groups": 4,
     "people": 254,
     "people_with_bios": 147,
-    "edges": 751,
+    "edges": 754,
     "themes": 17,
     "panels_matched": 14,
     "panel_edges": 58,
@@ -12,8 +12,9 @@
       "2026"
     ],
     "itc_people": 130,
-    "publications_matched": 0,
-    "coauthor_edges": 0,
+    "publications_matched": 1,
+    "outputs_tagged": 1,
+    "coauthor_edges": 3,
     "authors_unmatched": []
   },
   "nodes": [
@@ -31,7 +32,8 @@
       "number": 2,
       "name": "Transfer of Knowledge",
       "colour": "wg-2",
-      "memberCount": 82
+      "memberCount": 82,
+      "outputs": 1
     },
     {
       "id": "wg-3",
@@ -5586,6 +5588,24 @@
       "type": "panel",
       "weight": 1,
       "year": "2026"
+    },
+    {
+      "source": "eliza-gheorghe",
+      "target": "john-helferich",
+      "type": "coauthor",
+      "weight": 1
+    },
+    {
+      "source": "eliza-gheorghe",
+      "target": "tim-sweijs",
+      "type": "coauthor",
+      "weight": 1
+    },
+    {
+      "source": "john-helferich",
+      "target": "tim-sweijs",
+      "type": "coauthor",
+      "weight": 1
     }
   ]
 }
