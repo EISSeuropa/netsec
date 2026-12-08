@@ -6884,57 +6884,6 @@
       ]
     },
     {
-      "id": "maximilian",
-      "name": "Mr Maximilian",
-      "country": "France",
-      "country_code": "fr",
-      "affiliation": "SciencesPo Paris, Center for International Studies (CERI)",
-      "position": "PhD Candidate",
-      "roles": [],
-      "wgs": [],
-      "mentorship": [
-        "mentee"
-      ],
-      "regions": [
-        "Asia",
-        "Europe",
-        "Global and cross-regional"
-      ],
-      "stsm_hosting": "yes",
-      "wg_leadership": {},
-      "bio": "Maximilian Reinold is a PhD candidate at the Centre for International Studies (CERI) at Sciences Po Paris. His research focuses on maritime security, international order, and regional security cooperation in the Indo-Pacific.\n\nHis doctoral thesis examines the expansion and diversification of maritime security cooperation in the Indo-Pacific between 2000 and 2024, particularly in the context of great-power competition and changes in regional maritime order. Drawing on the English School of International Relations, his research combines network analysis and qualitative methods to study joint naval exercises, arms transfers, maritime capacity building, and regional maritime security forums. His other research interests include European security engagement in the Indo-Pacific, naval diplomacy, and the relationship between maritime power, international norms, and security cooperation.\n\nIn 2025, he was a Visiting Research Fellow at the S. Rajaratnam School of International Studies (RSIS) at Nanyang Technological University in Singapore. He previously contributed to a research project under NATO’s Science for Peace and Security Programme on regional security architectures and European and NATO engagement in the Indo-Pacific. Between 2023 and 2025, he taught political science at Sciences Po.\n\nHe has previously worked at the German Federal Academy for Security Policy, the German Federal Foreign Office, and the Konrad Adenauer Foundation in Mongolia. He holds a European Master in Global Studies from the Universities of Leipzig and Vienna and a Bachelor’s degree in Political Science from the University of Hamburg.",
-      "keywords": [
-        "maritime security",
-        "ocean governance",
-        "security cooperation",
-        "order",
-        "Indo-Pacific"
-      ],
-      "email": "",
-      "website": "",
-      "orcid": "",
-      "linkedin": "https://www.linkedin.com/in/maximilian-reinold-a59109175/",
-      "twitter": "",
-      "bluesky": "",
-      "mastodon": "",
-      "photo": "assets/images/people/maximilian.jpg",
-      "source": "form",
-      "photo_source_sha256": "4d264a5f2af24cb027a5b0410fc41204aac91761db464149f5ef02b063427241",
-      "joined": "2026-12-07",
-      "canonical_keywords": [
-        "International order",
-        "Maritime security",
-        "Ocean governance",
-        "Security cooperation"
-      ],
-      "themes": [
-        "Disciplines, theory and methods",
-        "EU, UN and other international organisations",
-        "Foreign policy and diplomacy",
-        "Transnational and human security"
-      ]
-    },
-    {
       "id": "milan-hiber",
       "name": "Mr Milan Hiber",
       "country": "Serbia",
@@ -7056,10 +7005,6 @@
       "count": 7
     },
     {
-      "keyword": "Maritime security",
-      "count": 7
-    },
-    {
       "keyword": "Strategy",
       "count": 7
     },
@@ -7069,6 +7014,10 @@
     },
     {
       "keyword": "International security",
+      "count": 6
+    },
+    {
+      "keyword": "Maritime security",
       "count": 6
     },
     {
@@ -7177,10 +7126,6 @@
     },
     {
       "keyword": "Intelligence studies",
-      "count": 3
-    },
-    {
-      "keyword": "International order",
       "count": 3
     },
     {
@@ -7312,6 +7257,10 @@
       "count": 2
     },
     {
+      "keyword": "International order",
+      "count": 2
+    },
+    {
       "keyword": "International relations theory",
       "count": 2
     },
@@ -7336,10 +7285,6 @@
       "count": 2
     },
     {
-      "keyword": "Ocean governance",
-      "count": 2
-    },
-    {
       "keyword": "Political psychology",
       "count": 2
     },
@@ -7361,10 +7306,6 @@
     },
     {
       "keyword": "Security and defence",
-      "count": 2
-    },
-    {
-      "keyword": "Security cooperation",
       "count": 2
     },
     {
@@ -8024,6 +7965,10 @@
       "count": 1
     },
     {
+      "keyword": "Ocean governance",
+      "count": 1
+    },
+    {
       "keyword": "Organisation studies",
       "count": 1
     },
@@ -8209,6 +8154,10 @@
     },
     {
       "keyword": "Security and space",
+      "count": 1
+    },
+    {
+      "keyword": "Security cooperation",
       "count": 1
     },
     {
@@ -8398,11 +8347,11 @@
   ],
   "theme_aggregate": [
     {
-      "theme": "Foreign policy and diplomacy",
-      "count": 43
+      "theme": "Cyber and emerging technology",
+      "count": 42
     },
     {
-      "theme": "Cyber and emerging technology",
+      "theme": "Foreign policy and diplomacy",
       "count": 42
     },
     {
@@ -8411,11 +8360,11 @@
     },
     {
       "theme": "Disciplines, theory and methods",
-      "count": 39
+      "count": 38
     },
     {
       "theme": "Transnational and human security",
-      "count": 33
+      "count": 32
     },
     {
       "theme": "European and transatlantic security order",
@@ -8435,7 +8384,7 @@
     },
     {
       "theme": "EU, UN and other international organisations",
-      "count": 16
+      "count": 15
     },
     {
       "theme": "Crisis management and critical systems resilience",
@@ -8811,11 +8760,11 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 95
+      "count": 94
     },
     {
       "region": "Global and cross-regional",
-      "count": 72
+      "count": 71
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
@@ -8835,7 +8784,7 @@
     },
     {
       "region": "Asia",
-      "count": 20
+      "count": 19
     },
     {
       "region": "Africa",
