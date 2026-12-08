@@ -164,6 +164,7 @@ maintainer-facing audience.
 
 #### Changed
 
+- The Roadmap records the first policy brief (D6), published on 7 December 2026, as a delivered milestone in Q4 2026, and the Year 1 anniversary card no longer lists the briefs as upcoming (EN, FR, DE). The French and German strings are machine translations.
 - The weekly member spotlight posts on Wednesdays at 10:00 Central European time, up from Tuesdays, and the home-page spotlight changes on the same day.
 
 - Site search runs on Pagefind 1.6.0, up from 1.5.2. A quoted phrase search finds more pages: "sécurité européenne" on the French site returns 8 pages, up from 3. Each language still indexes 159 pages.
