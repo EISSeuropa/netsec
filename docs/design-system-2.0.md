@@ -19,11 +19,11 @@ never the raw hex.**
 3. **Stroke icons for generic glyphs, brand icons for brands.** Lucide-style
    strokes for envelope/globe/etc; Simple Icons for ORCID, LinkedIn, X, Bluesky,
    Mastodon.
-4. **Motion is a hint, not a feature.** Hover transforms ‚â§ 4 px, transitions
-   ‚â§ 300 ms, no parallax or scroll-jacking.
+4. **Motion is a hint, not a feature.** Hover transforms ≤ 4 px, transitions
+   ≤ 300 ms, no parallax or scroll-jacking.
 5. **British English** copy throughout.
 6. **Accessibility first.** Every interactive element is keyboard reachable,
-   every colour pair meets WCAG 2.1 AA, every page passes the skip-link ‚Üí main
+   every colour pair meets WCAG 2.1 AA, every page passes the skip-link → main
    flow.
 
 ## Colour tokens
@@ -43,10 +43,11 @@ Defined as CSS custom properties on `:root` and `:root.dark`.
 | `--glass-border`    | `rgba(255,255,255,.6)`                                         | Glass card border                                          |
 | `--glass-shadow`    | `0 10px 40px rgba(20,35,80,.10), 0 1px 2px rgba(20,35,80,.06)` | Glass card shadow (rest)                                   |
 | `--glass-shadow-hover` | `0 18px 50px rgba(20,35,80,.14)`                            | Glass card shadow (hover)                                  |
-| `--accent`          | **`#003399`** (EU blue)                                        | Primary brand colour ‚Äî buttons, focus rings, accents       |
-| `--accent-2`        | **`#0a84ff`** (Apple blue)                                     | Hyperlinks, secondary accent, the colour-split headline word |
+| `--accent`          | **`#003399`** (EU blue)                                        | Primary brand colour — buttons, focus rings, accents       |
+| `--accent-2`        | **`#0a84ff`** (Apple blue)                                     | Brand colour for surfaces, borders, glows and focus. Never text in light mode |
+| `--link`            | `#0b6bcb`                                                      | Link text and the colour-split headline word (#1773)       |
 | `--accent-glow`     | `rgba(10,132,255,.35)`                                         | Soft glow under hovered primary buttons                    |
-| `--gold`            | `#ffcc00`                                                      | EU-stars yellow ‚Äî used sparingly                           |
+| `--gold`            | `#ffcc00`                                                      | EU-stars yellow — used sparingly                           |
 
 ### Working Group accents
 
@@ -55,10 +56,10 @@ member-card `.wg-chip`s and WG-scoped surfaces.
 
 | Token    | Value      | Working Group                    |
 | -------- | ---------- | -------------------------------- |
-| `--wg-1` | `#0a84ff`  | WG1 ‚Äî building the network       |
+| `--wg-1` | `#0973de`  | WG1 — building the network       |
 | `--wg-2` | `#10b981`  | WG2                              |
-| `--wg-3` | `#8b5cf6`  | WG3                              |
-| `--wg-4` | `#f59e0b`  | WG4 ‚Äî next generation            |
+| `--wg-3` | `#8457ea`  | WG3                              |
+| `--wg-4` | `#f59e0b`  | WG4 — next generation            |
 
 ### Semantic aliases & focus
 
@@ -66,34 +67,34 @@ Prefer these role names in new work so a token retint propagates:
 `--text-strong` / `--text-body` / `--text-muted` / `--text-link`,
 `--surface-page` / `--surface-card` / `--surface-card-strong`,
 `--border-card` / `--border-hairline`, and `--focus-ring`
-(`0 0 0 3px rgba(10,132,255,.45)` ‚Äî the shared `:focus-visible` ring).
+(`0 0 0 3px rgba(10,132,255,.45)` — the shared `:focus-visible` ring).
 
 ### Dark theme
 
 The dark theme (`:root.dark`) inverts `--bg-*`, `--ink*`, `--line`, and
-`--glass-*`, and ‚Äî unlike earlier guidance ‚Äî **brightens the brand accents for
-contrast on dark surfaces**: `--accent` ‚Üí `#6ea1ff`, `--accent-2` ‚Üí `#82b7ff`,
+`--glass-*`, and — unlike earlier guidance — **brightens the brand accents for
+contrast on dark surfaces**: `--accent` → `#6ea1ff`, `--accent-2` and `--link` → `#82b7ff`,
 with a matching `--accent-glow`. The FOUC-prevention script sets the theme
 before first paint, so there is no toggle transition.
 
 ### Ambience
 
 The signature backdrop is `.ambience`: the `--ambience` gradient
-(`linear-gradient(180deg,#eef3fc,#f6f8fc 40%,#fcfaf5)` ‚Äî cool blue ‚Üí off-white ‚Üí
+(`linear-gradient(180deg,#eef3fc,#f6f8fc 40%,#fcfaf5)` — cool blue → off-white →
 warm cream at the foot) with three large blurred **blobs** tinted `--blob-1`
-`#9bb8ff`, `--blob-2` `#ffd9a8`, `--blob-3` `#cdb6ff`, drifting on a 22‚Äì34 s
+`#9bb8ff`, `--blob-2` `#ffd9a8`, `--blob-3` `#cdb6ff`, drifting on a 22–34 s
 loop. Pure decoration, `aria-hidden="true"`.
 
 ## Typography
 
-- **Lexend** ‚Äî display + headings (`--font-display`), weights **300‚Äì700**,
+- **Lexend** — display + headings (`--font-display`), weights **300–700**,
   letter-spacing `-.02em` (`--ls-display`; big display `h1` tightens to
   `-.035em`, `--ls-h1`), line-height `1.15` (`--lh-tight`). High x-height,
   friendly, optimised for reading speed.
-- **Inter** ‚Äî body + UI (`--font-body`), weights **300‚Äì800**, letter-spacing
+- **Inter** — body + UI (`--font-body`), weights **300–800**, letter-spacing
   `-.005em` (`--ls-body`), line-height `1.55` (`--lh-body`).
-- **Monospace** (`--font-mono` = `ui-monospace, 'SF Mono', Menlo, monospace`) ‚Äî
-  eyebrows, dates, and meta lines (especially on the EISS √ó NetSec conference
+- **Monospace** (`--font-mono` = `ui-monospace, 'SF Mono', Menlo, monospace`) —
+  eyebrows, dates, and meta lines (especially on the EISS × NetSec conference
   slides) and inline code, for a precise "programme-listing" feel.
 
 Both webfonts are self-hosted as `assets/fonts/*.woff2` and preloaded in every
@@ -124,13 +125,13 @@ Heading hierarchy across the site is currently:
 | Level | Count      | Example                           |
 | ----- | ---------- | --------------------------------- |
 | `h1`  | 1 per page | "The Directory", "Grants & Calls" |
-| `h2`  | 6‚Äì9        | Major sections                    |
+| `h2`  | 6–9        | Major sections                    |
 | `h3`  | ~20        | Sub-sections, member names        |
 | `h4`  | ~18        | Card titles, country names        |
 
-Never skip a level (no `h2` ‚Üí `h4`).
+Never skip a level (no `h2` → `h4`).
 
-**Colour-split headlines:** the key phrase flips to `--accent-2` mid-sentence ‚Äî
+**Colour-split headlines:** the key phrase flips to `--accent-2` mid-sentence —
 *"Networking **European security** knowledge"*, *"A directory you can
 **actually search**"*.
 
@@ -149,19 +150,19 @@ and `--radius-pill 999px` (chips, eyebrows, tags).
 
 **Layout:** content maxes at `--maxw 1180px` (nav `--maxw-nav 1200px`) with a
 `--gutter 24px` side padding, and `--nav-offset 90px` scroll-padding under the
-sticky nav. Grids use `auto-fill` / `minmax()` so they re-flow continuously ‚Äî
+sticky nav. Grids use `auto-fill` / `minmax()` so they re-flow continuously —
 there is no fixed mobile breakpoint (soft shifts at < 880 px and < 600 px).
 
 ## Components
 
 The site is built from a small kit of components in `assets/css/site.css`; each
-has a leading comment block explaining intent. Use the existing classes ‚Äî don't
+has a leading comment block explaining intent. Use the existing classes — don't
 introduce parallel ones.
 
-### `.glass` ‚Äî the workhorse card
+### `.glass` — the workhorse card
 
 ```
-<article class="glass" style="padding:24px">‚Ä¶</article>
+<article class="glass" style="padding:24px">…</article>
 ```
 
 Backdrop-filter blur, semi-transparent fill, soft shadow, slight lift on hover.
@@ -170,13 +171,13 @@ cards, the timeline cards, the join-the-network CTA, the contact form, and the
 search toolbar. The `.glass-strong` variant swaps in `--glass-bg-strong` for the
 sticky nav and emphasis cards.
 
-### `.card-clickable` / `.card-stretch` ‚Äî whole-card click target
+### `.card-clickable` / `.card-stretch` — whole-card click target
 
 ```
 <article class="news-card glass card-clickable">
-  <h3>‚Ä¶</h3>
-  <p>‚Ä¶</p>
-  <a class="card-stretch" href="grants.html">View grants &amp; apply ‚Üí</a>
+  <h3>…</h3>
+  <p>…</p>
+  <a class="card-stretch" href="grants.html">View grants &amp; apply →</a>
 </article>
 ```
 
@@ -204,22 +205,22 @@ Notes and constraints:
 ### `.btn`, `.btn-primary`, `.btn-ghost`
 
 ```
-<a class="btn btn-primary" href="‚Ä¶">Discover the Action</a>
-<a class="btn btn-ghost"    href="‚Ä¶">Join the network</a>
+<a class="btn btn-primary" href="…">Discover the Action</a>
+<a class="btn btn-ghost"    href="…">Join the network</a>
 ```
 
-Primary = filled `--ink`, hover ‚Üí `--accent` + glow + 1 px lift. Ghost =
-transparent with a border, hover ‚Üí slight lift + glass fill. Radius
+Primary = filled `--ink`, hover → `--accent` + glow + 1 px lift. Ghost =
+transparent with a border, hover → slight lift + glass fill. Radius
 `--radius-btn`.
 
 ### `.chip`, `.wg-chip`, `.grant-tag`
 
 Small pill-shaped labels (`--radius-pill`):
 
-- `.chip` ‚Äî neutral keyword pill in the hero
-- `.wg-chip wg-1` ‚Ä¶ `wg-4` ‚Äî colour-coded Working Group chips (`--wg-1‚Ä¶4`) on
+- `.chip` — neutral keyword pill in the hero
+- `.wg-chip wg-1` … `wg-4` — colour-coded Working Group chips (`--wg-1…4`) on
   member cards
-- `.grant-tag` ‚Äî uppercase tag inside a grant card head
+- `.grant-tag` — uppercase tag inside a grant card head
 
 ### `.eyebrow`
 
@@ -276,7 +277,7 @@ card-body clicks, Enter/Space on a focused card, or a `#slug` hash. Esc or an
 outside click collapses; the URL hash mirrors the expanded card's `data-slug`.
 Long-term plan: a sticky side-panel pattern (Issue #72).
 
-### `.essc-member-card` ‚Äî the shared member popover
+### `.essc-member-card` — the shared member popover
 
 A floating profile card built once in `assets/js/site.js` and exposed as
 `window.netsecMemberCard` (`show(anchorEl, member, opts)` / `hide()`). A
@@ -288,7 +289,7 @@ the Summer School page share this one component.
 
 ### `.founding-badge`
 
-A quiet outlined pill on `/people.html` cards reading "Founding contributor" ‚Äî
+A quiet outlined pill on `/people.html` cards reading "Founding contributor" —
 transparent fill, muted border, small star glyph. Set from the
 `founding_contributor` flag that `scripts/sync-bios.py` reads from
 `data/founding-proposers.json` (see `docs/bios-setup.md`).
@@ -300,17 +301,17 @@ monogram, name, affiliation, and an optional coordinator tag. For faculty who
 are NetSec members, `site.js` swaps the monogram for the live directory headshot
 and adds a profile link, resolved by name.
 
-## Conference slide template (EISS √ó NetSec)
+## Conference slide template (EISS × NetSec)
 
-The 1280√ó720 conference deck (session-title, plenary / name-cards, thank-you /
+The 1280×720 conference deck (session-title, plenary / name-cards, thank-you /
 CTA) extends the same tokens with a slide-specific treatment:
 
 - **White solid cards** (no blur) where there is no backdrop to refract.
 - **Monospace meta** (`--font-mono`) for eyebrows, dates, and
-  `Date ¬∑ Time ¬∑ Venue` lines, often with a leading accent `‚óè` dot.
-- A faint **48‚Äì54 px grid** over the ambience, with the blob tints pulled into
+  `Date · Time · Venue` lines, often with a leading accent `●` dot.
+- A faint **48–54 px grid** over the ambience, with the blob tints pulled into
   the four corners (cool top-left, peach top-right, green/violet bottom).
-- The Apple-ish *"‚Ä¶and one more thing"* closer, used once.
+- The Apple-ish *"…and one more thing"* closer, used once.
 
 ## Animations & motion tokens
 
@@ -319,14 +320,14 @@ Apple-ish overshoot), with durations `--dur-fast .2s`, `--dur .25s`,
 `--dur-slow .35s`. Lifts are `--lift translateY(-4px)` (glass cards) and
 `--lift-sm translateY(-1px)` (buttons).
 
-- `.reveal` ‚Äî fades in + slides up 12 px when intersecting viewport. Default
+- `.reveal` — fades in + slides up 12 px when intersecting viewport. Default
   state is **visible**; the `js-reveal` class on `<html>` (added by `site.js`)
   opts in to the fade. If JS fails, content stays visible.
-- `.blob` ‚Äî the three `.ambience` blobs, drifting on a 22‚Äì34 s loop
+- `.blob` — the three `.ambience` blobs, drifting on a 22–34 s loop
   (`transform: translate + scale`). `aria-hidden="true"`.
-- Glass-card hovers ‚Äî `--dur-slow` `--lift` + shadow swap to
+- Glass-card hovers — `--dur-slow` `--lift` + shadow swap to
   `--glass-shadow-hover`.
-- Theme toggle ‚Äî instant; no transition.
+- Theme toggle — instant; no transition.
 
 Backdrop blur is tokenised too: `--blur-glass saturate(160%) blur(18px)`
 (cards), `--blur-nav saturate(180%) blur(20px)` (sticky nav),
@@ -338,22 +339,22 @@ Two SVG styles coexist by design:
 
 | Style        | When to use                                                     | Source / template                                                          |
 | ------------ | --------------------------------------------------------------- | -------------------------------------------------------------------------- |
-| Stroke       | Generic glyphs (envelope, globe, briefcase, microphone, etc.)   | Lucide-style: `stroke="currentColor"`, `stroke-width‚âà1.8‚Äì1.9`, `fill="none"` |
+| Stroke       | Generic glyphs (envelope, globe, briefcase, microphone, etc.)   | Lucide-style: `stroke="currentColor"`, `stroke-width≈1.8–1.9`, `fill="none"` |
 | Filled brand | Recognisable brand marks (ORCID, LinkedIn, X, Bluesky, Mastodon)| Simple Icons: `fill="currentColor"` (or brand colour via a dedicated class)  |
 
 **ORCID specifically** is rendered in brand green via `.contact-orcid`; other
 brand marks inherit `currentColor` so they pick up theme. Same-concept-same-icon
 rule: every conference grant uses the same microphone; every contact-item uses
-the same envelope. **No icon font** ‚Äî icons are inline SVG. Any `target="_blank"`
+the same envelope. **No icon font** — icons are inline SVG. Any `target="_blank"`
 http(s) link gets a Lucide external-link mark appended via CSS mask, so never
-type a trailing ‚Üí in link text. For new work, link Lucide from CDN.
+type a trailing → in link text. For new work, link Lucide from CDN.
 
 ### Roadmap feature chips (`rmi-*`)
 
 The public roadmap (`roadmap.html` + FR + DE) badges its headline release cards
 with a row of icon chips (`.rm-features`, issue #767). Icons are defined once per
 page as a hidden inline `<svg><defs>` sprite of `<symbol id="rmi-*">` and
-referenced via same-document `<use href="#rmi-‚Ä¶">` ‚Äî no extra request, no JS.
+referenced via same-document `<use href="#rmi-…">` — no extra request, no JS.
 
 | Symbol id       | Concept                                               |
 | --------------- | ----------------------------------------------------- |
@@ -385,7 +386,7 @@ Official marks live under `assets/images/brand/` (shipped v1.8.0):
 | `netsec-lockup-primary.png` | Default lockup, for light backgrounds.                                   |
 | `netsec-lockup-white.png`   | Lockup for dark backgrounds.                                             |
 | `netsec-lockup-mono.png`    | Single-colour lockup for print.                                          |
-| `netsec-mark.png` (595√ó599) | The four-petal mark on its own ‚Äî avatars, favicons, tight spaces.        |
+| `netsec-mark.png` (595×599) | The four-petal mark on its own — avatars, favicons, tight spaces.        |
 
 The header uses `*-nav` crops (light/dark swapped by `.dark`) and falls back to
 `netsec-mark-nav.png` below 700 px. The favicon family and PWA
@@ -409,7 +410,7 @@ specimens) is the public press kit at `press-kit.html`.
 | < 880 px   | Mobile nav (menu-toggle), single-column hero, smaller paddings                  |
 | < 600 px   | MC stats stack to one column, timeline node sizes shrink, country grid compacts |
 
-There is **no fixed mobile breakpoint** ‚Äî most layouts use `auto-fill` /
+There is **no fixed mobile breakpoint** — most layouts use `auto-fill` /
 `minmax()` grids so they re-flow continuously.
 
 ## Accessibility checklist for new work
