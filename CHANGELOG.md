@@ -150,7 +150,11 @@ maintainer-facing audience.
 
 ## [Unreleased]
 
-_Nothing yet._
+### Index of changes
+
+#### Fixed
+
+- The v1.17.0 roadmap card has a French and German title and summary. The French and German strings are machine translations.
 
 ## [1.17.0] · 2026-12-08 — The first policy brief and the news form
 
