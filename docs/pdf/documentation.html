@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<title>NetSec — Website & Directory · Documentation Pack v1.14.1</title>
+<title>NetSec — Website & Directory · Documentation Pack v1.15.0</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Lexend:wght@300;400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap">
@@ -652,7 +652,7 @@ pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
       </div>
       <div class="item">
         <div class="label">Version &amp; Date</div>
-        <div class="value">v1.14.1 · December 2026</div>
+        <div class="value">v1.15.0 · December 2026</div>
       </div>
       <div class="item">
         <div class="label">Author</div>
@@ -841,7 +841,7 @@ pre code{background:transparent;color:inherit;padding:0;font-size:inherit}
     <div>
       <strong style="color:#fff">netsec-cost.eu</strong> · COST Action CA24154 · MoU 063/25
     </div>
-    <span class="url">v1.14.1 · December 2026</span>
+    <span class="url">v1.15.0 · December 2026</span>
   </footer>
 
 </section>
@@ -1303,36 +1303,38 @@ sequenceDiagram
   </div>
 
   <h2>Data flow: news to social media</h2>
-  <p>News on the site (and the weekly member spotlight) can be reposted to Bluesky and LinkedIn, with a human approval step before anything goes public. The pipeline is a <em>consumer</em> of surfaces that are already published, so it never invents content: it reposts the RSS feed and the rotated spotlight. Two posting paths run side by side, with different risk profiles.</p>
-  <p>The <strong>news / curated-thread path</strong> is approval-gated: a job pauses inside the <code>social</code> environment until a required reviewer reads the exact post and approves it. A news item can opt out, or hand itself to a hand-written multi-post thread, through a <code>social</code> field in <code>data/news.json</code>. The <strong>weekly spotlight path</strong> is treated as low-risk and posts ungated from the rotation workflow inside a separate <code>social-auto</code> environment. Both paths share one dedup ledger (<code>data/social-posted.json</code>), so nothing is ever posted twice.</p>
+  <p>A news item starts as a <strong>News item</strong> issue (<code>.github/ISSUE_TEMPLATE/news.yml</code>). The form has a box for each place the item appears: a website summary of up to 300 characters for the home page card, a LinkedIn post of up to 3,000 characters and a Bluesky post of up to 300 characters, link included. Post on boxes choose LinkedIn, Bluesky or both, and "Do not post" keeps an item on the website only. A photo dragged into the Image field goes on both posts, and its required description becomes the alt text. <code>@NetSec</code>, <code>@EISS</code> and <code>@COST</code> become tags on each network (<code>data/social-accounts.json</code>).</p>
+  <p>When a publisher named in the <code>NEWS_PUBLISHERS</code> variable files the form, <code>news-publish.yml</code> checks every box against its limit, adds the item to <code>data/news.json</code> with French and German machine translations, turns the photo upright, strips its camera data and shrinks it to fit Bluesky, rebuilds <code>news.xml</code> and opens a PR. A form the run cannot use stops with a comment on the issue saying what to change, and editing the issue starts the run again. <code>news-preview.yml</code> comments on the PR with the exact posts. Merging approves the translations and publishes the item.</p>
+  <p>The <code>news.xml</code> change on <code>main</code> starts <code>social-bluesky.yml</code>, which pauses inside the <code>social</code> environment until a required reviewer approves the posts. Each network posts on its own: when one fails the other still posts, and the next approved run retries only the one that failed. Two weekly workflows post without approval from the <code>social-auto</code> environment. <code>directory-welcome.yml</code> names the members who joined the Directory that week every Tuesday at 10:00 Paris time, with a card of their photos and country flags, and posts nothing in a week with nobody new. <code>spotlight-rotate.yml</code> posts the member spotlight every Wednesday. All three share one dedup ledger (<code>data/social-posted.json</code>), so nothing is posted twice.</p>
 
   <div class="diagram">
     <div class="mermaid">
 sequenceDiagram
-    participant Ed as Editor (PR)
-    participant N as news.xml + data/news.json
+    participant P as Publisher<br/>(News item issue)
+    participant NP as news-publish.yml
+    participant M as Maintainer<br/>(news PR)
     participant SB as social-bluesky.yml
     participant A as Reviewer
-    participant SR as spotlight-rotate.yml<br/>(Wed 10:00 Paris)
+    participant W as Weekly welcome (Tue)<br/>+ spotlight (Wed)
     participant L as data/social-posted.json
     participant B as Bluesky + LinkedIn
 
-    Note over Ed,A: News + curated threads (gated)
-    Ed->>N: Add item (honours the `social` field)
-    N->>SB: Fire on news.xml change
-    SB->>SB: preview (dry-run + count)
-    alt Something pending
-        SB->>A: Pause at the `social` gate
-        A->>B: Approve, then post
-        B->>L: Record keys via auto-merge PR
-    else Nothing new
-        SB-->>SB: Skip the publish job
+    Note over P,A: News item (gated)
+    P->>NP: File the form (summary, posts, photo, Post on)
+    alt Form needs a change
+        NP-->>P: Comment on the issue, edit to rerun
+    else Form is valid
+        NP->>M: PR with news.json, news.xml, FR + DE, photo
     end
-    Note over SR,B: Weekly spotlight (ungated, low risk)
-    SR->>B: Post the week's member (social-auto)
-    SR->>L: Record the ISO-week key
+    M->>SB: Merge, news.xml changes on main
+    SB->>A: Pause at the `social` gate
+    A->>B: Approve, then post to each ticked network
+    B->>L: Record keys via auto-merge PR
+    Note over W,B: Weekly welcome and spotlight (ungated, social-auto)
+    W->>B: Post the week's new members, then the spotlight
+    W->>L: Record welcome and ISO-week keys
     </div>
-    <div class="diagram-caption">Figure 10 &middot; Social pipeline. Added v1.12.0. The <code>social</code> gate protects both the action (posting) and the access: the Bluesky and LinkedIn credentials are environment secrets, released only after a reviewer approves. The dedup key is the news item id (its <code>&lt;guid&gt;</code>), not the link, so two items pointing at the same page never collide.</div>
+    <div class="diagram-caption">Figure 10 &middot; Social pipeline. Added v1.12.0, redrawn in v1.17.0 for the News item form and the weekly welcome. The <code>social</code> gate protects both the action (posting) and the access: the Bluesky and LinkedIn credentials are environment secrets, released only after a reviewer approves. The dedup key is the news item id (its <code>&lt;guid&gt;</code>), not the link, so two items pointing at the same page never collide. A welcome records each member it names as <code>welcome::&lt;id&gt;</code>.</div>
   </div>
 
   <h2>Data flow: per-member share cards</h2>
@@ -1470,10 +1472,13 @@ sequenceDiagram
 │   ├── roadmap-refresh.yml          # Daily autostamp + milestone progress (v1.14.0)
 │   ├── spotlight-rotate.yml         # Weekly member spotlight + social post
 │   ├── social-bluesky.yml           # Approval-gated news posts to Bluesky + LinkedIn
+│   ├── news-publish.yml             # News item issue to a news PR, FR + DE translated (v1.17.0)
+│   ├── news-preview.yml             # Comments a news PR with its exact posts
+│   ├── directory-welcome.yml        # Tuesday welcome to new Directory members (v1.17.0)
 │   ├── failure-alarm.yml            # Files an assigned issue when a scheduled run fails
 │   ├── launch-qa-link-check.yml     # Link check on HTML PRs + weekly
 │   ├── i18n-drift.yml               # Runs drift checker on HTML PRs
-│   └── …                            # 23 further lints, gates and housekeeping jobs
+│   └── …                            # 25 further lints, gates and housekeeping jobs
 │
 ├── docs/                            # Internal documentation
 │   ├── architecture.md  design-system.md  admin-guide.md
@@ -2431,7 +2436,10 @@ scripts/release.sh 1.1.0 --dry-run # preview, change nothing</code></pre>
 
   <div class="changelog-entries">
 
-  <h2 class="current">v1.14.1 · December 2026 · Cover bump for website v1.17.0</h2>
+  <h2 class="current">v1.15.0 · December 2026 · Section-level catch-up to website v1.17.0</h2>
+  <p class="cl-summary">Section 02's <em>Data flow: news to social media</em> describes the News item form: a website summary, a LinkedIn post and a Bluesky post with their limits, the Post on boxes and a photo with its description. It follows the item from <code>news-publish.yml</code> to the news PR and its preview comment, then to the gated posts, where each network now posts on its own. Figure 10 is redrawn with the form and the weekly welcome (<code>directory-welcome.yml</code>, Tuesdays). The repository tree lists <code>news-publish.yml</code>, <code>news-preview.yml</code> and <code>directory-welcome.yml</code> (#2338).</p>
+
+  <h2>v1.14.1 · December 2026 · Cover bump for website v1.17.0</h2>
   <p class="cl-summary">Cover bump matching website <a href="https://github.com/EISSeuropa/netsec.github.io/releases/tag/v1.17.0">v1.17.0</a>. The Publications page lists the Action's first output, Working Group 2's Policy Brief No. 1/2026, with its Zenodo DOI, and D6 reads as delivered. News items are filed through the News item issue form, with a website summary, a LinkedIn post, a Bluesky post and a photo, and a weekly welcome to new Directory members posts on Tuesdays. The ESSC 2027 page names its international scientific board. Figure 10 gives the spotlight its new day, Wednesday. The colour table adds <code>--link</code>, the link-text colour since #1773, and the dark-theme accent values (#2247).</p>
   <p class="cl-summary">Section-level catch-up is deferred to the next pack revision. Section 02's social pipeline still describes news entering by pull request, and Figure 10 does not yet show the News item form or the weekly welcome workflow (<code>directory-welcome.yml</code>). Tracked in <a href="https://github.com/EISSeuropa/netsec.github.io/issues/2338">#2338</a>.</p>
 
