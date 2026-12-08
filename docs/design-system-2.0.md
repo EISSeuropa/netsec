@@ -107,18 +107,19 @@ Clamp-based, matching the live-site fluid sizes:
 
 | Token         | Value                          | Used for                        |
 | ------------- | ------------------------------ | ------------------------------- |
-| `--fs-h1`     | `clamp(2.4rem,5.2vw,4.4rem)`   | One `h1` per page               |
+| `--fs-display`| `clamp(2.7rem,6vw,4.6rem)`     | Home hero lockup                |
+| `--fs-h1`     | `clamp(2.4rem,4.8vw,3.6rem)`   | One `h1` per page               |
 | `--fs-h2`     | `clamp(1.8rem,3.2vw,2.6rem)`   | Major sections                  |
-| `--fs-h3`     | `1.25rem`                      | Sub-sections, member names      |
+| `--fs-h3`     | `clamp(1.18rem,1.6vw,1.35rem)` | Sub-sections, member names      |
 | `--fs-h4`     | `1rem`                         | Card titles, country names      |
-| `--fs-lede`   | `clamp(1.05rem,1.4vw,1.2rem)`  | Hero lede, section intros       |
+| `--fs-lede`   | `clamp(1.08rem,1.5vw,1.22rem)` | Hero lede, section intros       |
 | `--fs-body`   | `1rem`                         | Body copy                       |
 | `--fs-sm`     | `.92rem`                       | UI labels, nav                  |
 | `--fs-xs`     | `.82rem`                       | Chips, fineprint                |
 | `--fs-eyebrow`| `.78rem`                       | Uppercase section label (tracking `--ls-eyebrow` `.14em`) |
 
-Weight tokens: `--fw-light 300` ¬∑ `--fw-regular 400` ¬∑ `--fw-medium 500` ¬∑
-`--fw-semibold 600` ¬∑ `--fw-bold 700` ¬∑ `--fw-heavy 800`.
+Weight tokens: `--fw-light 300` · `--fw-regular 400` · `--fw-medium 500` ·
+`--fw-semibold 600` · `--fw-bold 700` · `--fw-heavy 800`.
 
 Heading hierarchy across the site is currently:
 
@@ -131,7 +132,7 @@ Heading hierarchy across the site is currently:
 
 Never skip a level (no `h2` → `h4`).
 
-**Colour-split headlines:** the key phrase flips to `--accent-2` mid-sentence —
+**Colour-split headlines:** the key phrase flips to `--link` mid-sentence —
 *"Networking **European security** knowledge"*, *"A directory you can
 **actually search**"*.
 
@@ -316,7 +317,7 @@ CTA) extends the same tokens with a slide-specific treatment:
 ## Animations & motion tokens
 
 One easing curve everywhere: `--ease` `cubic-bezier(.22,.61,.36,1)` (a gentle
-Apple-ish overshoot), with durations `--dur-fast .2s`, `--dur .25s`,
+Apple-ish overshoot), with durations `--dur-fast .15s`, `--dur .25s`,
 `--dur-slow .35s`. Lifts are `--lift translateY(-4px)` (glass cards) and
 `--lift-sm translateY(-1px)` (buttons).
 
