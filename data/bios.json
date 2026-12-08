@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-07T18:23:37+00:00",
+  "generated_at": "2026-12-08T16:43:38+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-07T18:23:37+00:00"
+    "last_synced": "2026-12-08T16:43:38+00:00"
   },
   "members": [
     {
@@ -6981,6 +6981,52 @@
         "Foreign policy and diplomacy",
         "Transnational and human security"
       ]
+    },
+    {
+      "id": "lennaert-jonkers",
+      "name": "Mr Lennaert Jonkers",
+      "country": "Netherlands",
+      "country_code": "nl",
+      "affiliation": "DevelopMinded",
+      "position": "Managing Director",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Global and cross-regional"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Lennaert Jonkers is Founder and Managing Director of DevelopMinded B.V., a deep-tech valorisation and advisory firm that has supported more than 1000 ventures. He advises governments and industry on dual-use innovation and defence capability-building and serves as an evaluator for European and international defence initiatives and the European Commission’s JRC. He is a NASA Centennial Challenges Judge, a member of DARPA’s LOGIC initiative, and a World Economic Forum expert.",
+      "keywords": [
+        "Energy Security",
+        "Super Intelligence/Artificial Intelligence",
+        "Emerging Technologies",
+        "Intelligence"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "",
+      "linkedin": "https://www.linkedin.com/in/lennaertjonkers/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-08",
+      "canonical_keywords": [
+        "Emerging technology",
+        "Energy security",
+        "Intelligence studies",
+        "Super intelligence/artificial intelligence"
+      ],
+      "themes": [
+        "Climate, energy and environmental security",
+        "Cyber and emerging technology",
+        "Intelligence, information and influence"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7077,6 +7123,10 @@
       "count": 4
     },
     {
+      "keyword": "Intelligence studies",
+      "count": 4
+    },
+    {
       "keyword": "National security",
       "count": 4
     },
@@ -7121,11 +7171,15 @@
       "count": 3
     },
     {
-      "keyword": "European strategic autonomy",
+      "keyword": "Emerging technology",
       "count": 3
     },
     {
-      "keyword": "Intelligence studies",
+      "keyword": "Energy security",
+      "count": 3
+    },
+    {
+      "keyword": "European strategic autonomy",
       "count": 3
     },
     {
@@ -7194,14 +7248,6 @@
     },
     {
       "keyword": "Defence economics",
-      "count": 2
-    },
-    {
-      "keyword": "Emerging technology",
-      "count": 2
-    },
-    {
-      "keyword": "Energy security",
       "count": 2
     },
     {
@@ -8257,6 +8303,10 @@
       "count": 1
     },
     {
+      "keyword": "Super intelligence/artificial intelligence",
+      "count": 1
+    },
+    {
       "keyword": "Surveillance",
       "count": 1
     },
@@ -8348,7 +8398,7 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 42
+      "count": 43
     },
     {
       "theme": "Foreign policy and diplomacy",
@@ -8380,7 +8430,7 @@
     },
     {
       "theme": "Intelligence, information and influence",
-      "count": 18
+      "count": 19
     },
     {
       "theme": "EU, UN and other international organisations",
@@ -8408,7 +8458,7 @@
     },
     {
       "theme": "Climate, energy and environmental security",
-      "count": 5
+      "count": 6
     },
     {
       "theme": "Political psychology, public opinion and decision-making",
@@ -8764,7 +8814,7 @@
     },
     {
       "region": "Global and cross-regional",
-      "count": 71
+      "count": 72
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
