@@ -1529,13 +1529,14 @@ sequenceDiagram
       <tr><td><code>--glass-bg</code></td><td><code>rgba(255,255,255,.55)</code></td><td>Default glass card fill</td></tr>
       <tr><td><code>--glass-bg-strong</code></td><td><code>rgba(255,255,255,.72)</code></td><td>Sticky nav, opaque cards</td></tr>
       <tr><td><code>--accent</code></td><td><strong><code>#003399</code></strong> EU blue</td><td>Primary buttons, focus rings, accents</td></tr>
-      <tr><td><code>--accent-2</code></td><td><strong><code>#0a84ff</code></strong> Apple blue</td><td>Hyperlinks, secondary accent</td></tr>
+      <tr><td><code>--accent-2</code></td><td><strong><code>#0a84ff</code></strong> Apple blue</td><td>Secondary accent: surfaces, borders, glows and focus</td></tr>
+      <tr><td><code>--link</code></td><td><strong><code>#0b6bcb</code></strong></td><td>Link text and the colour-split headline word (4.96:1 on <code>--bg-0</code>, #1773)</td></tr>
       <tr><td><code>--accent-glow</code></td><td><code>rgba(10,132,255,.35)</code></td><td>Soft glow under hovered buttons</td></tr>
       <tr><td><code>--ease</code></td><td><code>cubic-bezier(.22,.61,.36,1)</code></td><td>Default transition curve</td></tr>
     </tbody>
   </table>
 
-  <p>Dark theme inverts <code>--bg-*</code>, <code>--ink*</code>, <code>--line</code>, and <code>--glass-*</code> but keeps <code>--accent</code> and <code>--accent-2</code> identical so brand colour is constant across modes.</p>
+  <p>Dark theme inverts <code>--bg-*</code>, <code>--ink*</code>, <code>--line</code>, and <code>--glass-*</code> and lightens the accents: <code>--accent</code> becomes <code>#6ea1ff</code>, and <code>--accent-2</code> and <code>--link</code> both become <code>#82b7ff</code>.</p>
 
   <h2>Typography</h2>
 
@@ -2431,7 +2432,7 @@ scripts/release.sh 1.1.0 --dry-run # preview, change nothing</code></pre>
   <div class="changelog-entries">
 
   <h2 class="current">v1.14.1 · December 2026 · Cover bump for website v1.17.0</h2>
-  <p class="cl-summary">Cover bump matching website <a href="https://github.com/EISSeuropa/netsec.github.io/releases/tag/v1.17.0">v1.17.0</a>. The Publications page lists the Action's first output, Working Group 2's Policy Brief No. 1/2026, with its Zenodo DOI, and D6 reads as delivered. News items are filed through the News item issue form, with a website summary, a LinkedIn post, a Bluesky post and a photo, and a weekly welcome to new Directory members posts on Tuesdays. The ESSC 2027 page names its international scientific board. Figure 10 gives the spotlight its new day, Wednesday.</p>
+  <p class="cl-summary">Cover bump matching website <a href="https://github.com/EISSeuropa/netsec.github.io/releases/tag/v1.17.0">v1.17.0</a>. The Publications page lists the Action's first output, Working Group 2's Policy Brief No. 1/2026, with its Zenodo DOI, and D6 reads as delivered. News items are filed through the News item issue form, with a website summary, a LinkedIn post, a Bluesky post and a photo, and a weekly welcome to new Directory members posts on Tuesdays. The ESSC 2027 page names its international scientific board. Figure 10 gives the spotlight its new day, Wednesday. The colour table adds <code>--link</code>, the link-text colour since #1773, and the dark-theme accent values (#2247).</p>
   <p class="cl-summary">Section-level catch-up is deferred to the next pack revision. Section 02's social pipeline still describes news entering by pull request, and Figure 10 does not yet show the News item form or the weekly welcome workflow (<code>directory-welcome.yml</code>).</p>
 
   <h2>v1.14.0 · November 2026 · Section-level catch-up to website v1.16.0</h2>
