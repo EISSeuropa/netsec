@@ -49,13 +49,14 @@ and `:root.dark`. **Always reference the token**, never the raw hex.
 | `--glass-border`      | `rgba(255,255,255,.6)`  | Glass card border                                              |
 | `--glass-shadow`      | `0 10px 40px rgba(20,35,80,.10), 0 1px 2px rgba(20,35,80,.06)` | Glass card shadow             |
 | `--accent`            | **`#003399`** (EU blue) | Primary brand colour — buttons, focus rings, accents           |
-| `--accent-2`          | **`#0a84ff`** (Apple blue) | Hyperlinks, secondary accent                                 |
+| `--accent-2`          | **`#0a84ff`** (Apple blue) | Brand colour for surfaces, borders, glows and focus. Never text in light mode (3.43:1) |
+| `--link`              | `#0b6bcb`               | Link text and the colour-split headline word (4.96:1 on `--bg-0`, #1773) |
 | `--accent-glow`       | `rgba(10,132,255,.35)`  | Soft glow under hovered primary buttons                        |
 | `--ease`              | `cubic-bezier(.22,.61,.36,1)` | Default transition curve — Apple-ish overshoot          |
 
 The dark theme inverts `--bg-*`, `--ink*`, `--line`, and `--glass-*`
-but keeps `--accent` / `--accent-2` identical so brand colour is
-constant across modes.
+and brightens the accents for contrast on dark surfaces: `--accent`
+becomes `#6ea1ff`, and `--accent-2` and `--link` both become `#82b7ff`.
 
 ### Type, spacing and imagery tokens
 
