@@ -5066,6 +5066,9 @@ main:has(.ecs-nav) [id]{scroll-margin-top:56px}
   .ca-badge { padding-top: 12px; padding-bottom: 12px; }
   .programme-download { padding-top: 13px; padding-bottom: 13px; }
   .chip { padding-top: 13px; padding-bottom: 13px; }
+  /* 21px of text plus 24px of padding: 45px. The margin gives back the top
+     padding, so the link sits where it does with a mouse. */
+  .wg-pub-all { padding-top: 12px; padding-bottom: 12px; margin-top: calc(.85rem - 12px); }
   /* The padding now spaces the rows, so the row gap would only double it,
      and the margins give back the padding above the first row and below
      the last. */
