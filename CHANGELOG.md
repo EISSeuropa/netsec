@@ -150,6 +150,10 @@ maintainer-facing audience.
 
 ## [Unreleased]
 
+_Nothing yet._
+
+## [1.17.0] · 2026-12-08 — The first policy brief and the news form
+
 > The Action's first publication, Working Group 2's Policy Brief No. 1/2026, is on the Publications page with its Zenodo DOI, and D6 reads as delivered. A news item now goes to the website, LinkedIn and Bluesky from one form, with its own text for each network and a photo. New Directory members get a weekly welcome on both networks, and the ESSC 2027 page names its international scientific board.
 
 ### For the team
@@ -1463,7 +1467,8 @@ Open Graph, Twitter Card, JSON-LD (Organization + WebSite + WebPage), canonical 
 - Members' Wiki seeded with glossary, FAQ, onboarding, meeting-notes convention, decisions log.
 - Dual licensing — MIT for code, CC BY 4.0 for content + docs.
 
-[Unreleased]: https://github.com/EISSeuropa/netsec.github.io/compare/v1.16.0...HEAD
+[Unreleased]: https://github.com/EISSeuropa/netsec.github.io/compare/v1.17.0...HEAD
+[1.17.0]: https://github.com/EISSeuropa/netsec.github.io/compare/v1.16.0...v1.17.0
 [1.16.0]: https://github.com/EISSeuropa/netsec.github.io/compare/v1.15.0...v1.16.0
 [1.15.0]: https://github.com/EISSeuropa/netsec.github.io/compare/v1.14.0...v1.15.0
 [1.14.0]: https://github.com/EISSeuropa/netsec.github.io/compare/v1.13.0...v1.14.0

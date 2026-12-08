@@ -88,23 +88,23 @@
       "due": "2026-10-06"
     },
     "v1.16.0": {
-      "closed": 196,
-      "total": 198,
-      "percent": 99,
-      "state": "open",
+      "closed": 180,
+      "total": 180,
+      "percent": 100,
+      "state": "closed",
       "due": "2026-12-08"
     },
     "v1.17.0": {
-      "closed": 53,
-      "total": 63,
-      "percent": 84,
+      "closed": 73,
+      "total": 73,
+      "percent": 100,
       "state": "open",
-      "due": "2027-01-10"
+      "due": "2026-12-11"
     },
     "v1.18.0": {
       "closed": 3,
-      "total": 11,
-      "percent": 27,
+      "total": 23,
+      "percent": 13,
       "state": "open",
       "due": "2027-04-30"
     },
