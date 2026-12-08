@@ -150,23 +150,38 @@ maintainer-facing audience.
 
 ## [Unreleased]
 
+> The Action's first publication, Working Group 2's Policy Brief No. 1/2026, is on the Publications page with its Zenodo DOI, and D6 reads as delivered. A news item now goes to the website, LinkedIn and Bluesky from one form, with its own text for each network and a photo. New Directory members get a weekly welcome on both networks, and the ESSC 2027 page names its international scientific board.
+
+### For the team
+
+To announce something, file a News item issue: write the website summary, the LinkedIn post and the Bluesky post, tick the networks it should go to, and drag in a photo with a short description. If something in the form needs changing, the run says what on the issue, and editing the issue starts it again. New Directory members are welcomed on LinkedIn and Bluesky every Tuesday, and the member spotlight now posts on Wednesdays.
+
+### The first policy brief
+
+Policy Brief No. 1/2026, *Strategy Beyond Rearmament*, by John Helferich, Eliza Gheorghe and Tim Sweijs, is the Action's first output and its first D6 policy brief. The Publications page and Working Group 2's related publications link to the Zenodo record (DOI 10.5281/zenodo.24949673). The About page timeline and the roadmap record D6 as delivered on 7 December 2026, and a news item announces the brief on the site, in the feed and on LinkedIn and Bluesky.
+
+### One form for the website, LinkedIn and Bluesky
+
+The News item form has a box for each place an item appears: a website summary, a LinkedIn post and a Bluesky post, each checked against its own limit. The publisher ticks the networks the item goes to and can add a photo, which the run turns upright, strips of its camera data and shrinks to fit Bluesky. `@NetSec`, `@EISS` and `@COST` become tags on both networks, and a post copied from LinkedIn can be pasted as it is. A form the robot cannot post stops with a comment saying what to change, and when one network fails the other still posts. Every Tuesday a welcome names the members who joined the Directory that week, with a card of their photos and country flags.
+
+### ESSC 2027 and ESSC 2026
+
+The ESSC 2027 page introduces the international scientific board, which decides on the submissions by 20 February 2027: Prof. Filip Ejdus and Dr Arthur Laudrain chair it, and the eight closed-panel chairs are its members. Hotel N and Hotel M in Voždovac replace Hotel Slavija, which is under reconstruction, and the call no longer states the prize amount. The ESSC 2026 page links to the recording of the closing session and the best paper prize award.
+
+### Index of changes
+
 #### Added
 
 - The Publications page lists the Action's first output, Policy Brief No. 1/2026 "Strategy Beyond Rearmament: Aligning Deterrence and Diplomacy in a Fragmented Security Order" by John Helferich, Eliza Gheorghe and Tim Sweijs (Working Group 2, deliverable D6). The entry links to the Zenodo record (DOI 10.5281/zenodo.24949673) and also appears under Working Group 2's related publications. The page introduction no longer says the first outputs are expected in December 2026. On the About page timeline, the M12 milestone of D6 reads as delivered (#447). A news item announces the brief on the home page, on /news and in the feed, with posts for LinkedIn and Bluesky. The French and German strings are machine translations.
-
 - The ESSC 2027 page replaces its Conference Chairs section with the international scientific board. Prof. Filip Ejdus and Dr Arthur Laudrain are its board chairs, and its other members are the eight closed-panel chairs. The title "board chair" keeps them apart from panel chairs. The section says the board sets the conference themes and reviews the submissions, and each member is listed with the panel they chair. The board chair cards no longer carry COST roles. The section bar link reads Scientific board. The 20 February key date gives the decisions to the international scientific board, in place of the organising committee and the chairs. The French and German wording is a machine translation. The same change is proposed on the EISS site.
-
 - The News item form has a box for each surface: a Website summary (up to 300 characters, the home page card), a LinkedIn post (up to 3,000 characters) and a Bluesky post (up to 300 characters, the link included), next to the Body (now up to 2,000 characters). The posts keep their line breaks, emojis and hashtags, and an empty post box falls back to the headline, the body and the link. `@NetSec`, `@EISS` and `@COST` tag the account on LinkedIn and Bluesky (`data/social-accounts.json`), and hashtags are clickable on Bluesky. Every box is checked against its limit, and an unknown tag, a Link that is not an address or a date in another format stops the run with a comment saying what to change. A publisher who edits the issue starts the run again. The same change is proposed on the EISS site (EISSeuropa/EISSeuropa.github.io#2195).
-
 - The News item form takes a photo for the LinkedIn and Bluesky posts. The photo is dragged into the Image field, and a required Image description becomes its alt text. The publishing run downloads the photo, turns it upright, removes its camera data (including the place it was taken) and shrinks a large one to fit Bluesky's 1 MB limit, then adds it to the news PR. The photo comes before the event card on the posts. A photo that cannot be read, or one without a description, stops the run with a comment saying what to change. The same feature shipped on the EISS site (EISSeuropa/EISSeuropa.github.io#2193).
-
 - A weekly welcome to new Directory members goes out on LinkedIn and Bluesky every Tuesday at 10:00 Central European time (#2236). The LinkedIn post lists each member who joined, with their role and country. The Bluesky post gives the number of members, their countries and as many names as fit in 300 characters, and mentions the members who gave a Bluesky handle. Both link to the Directory and carry a card with the new members' photos, names and country flags (#2237). Only members with a photo are pictured, up to seven, or six and a "+N more members" tile that counts everyone else. The welcome names only members who joined from 13 November 2026, and a week with nobody new posts nothing. Before that date the workflow writes the post to its run summary and publishes nothing.
 
 #### Changed
 
 - The Roadmap records the first policy brief (D6), published on 7 December 2026, as a delivered milestone in Q4 2026, and the Year 1 anniversary card no longer lists the briefs as upcoming (EN, FR, DE). The French and German strings are machine translations.
 - The weekly member spotlight posts on Wednesdays at 10:00 Central European time, up from Tuesdays, and the home-page spotlight changes on the same day.
-
 - Site search runs on Pagefind 1.6.0, up from 1.5.2. A quoted phrase search finds more pages: "sécurité européenne" on the French site returns 8 pages, up from 3. Each language still indexes 159 pages.
 - The ESSC 2027 call for papers no longer states the prize amount. It still names the European Security Studies Prize, who is eligible and the mentoring that comes with it.
 - `@COST` in a LinkedIn post mentions the COST Association page (`urn:li:organization:1050548` in `data/social-accounts.json`). Until now it went out as the plain name. On Bluesky it stays the plain name, as COST has no account there.
@@ -178,6 +193,7 @@ maintainer-facing audience.
 
 #### Fixed
 
+- The news card for the ESSC 2027 call for papers shows the EU emblem and "Funded by the European Union" beside the COST logo (#2329).
 - The Directory places 22 more research keywords. Eleven join a research theme, among them Terrorism under Transnational and human security and Trusted computing under Cyber and emerging technology. Six fold into an existing keyword, such as Euroepan security into European security and Order into International order. China, Moldova, Transnistria, South Asia and Indo-Pacific leave the keywords, as the research regions already cover them (#2302).
 - A failure on one network no longer stops a news post on the other: when Bluesky or LinkedIn fails, the other still posts, and the next approved run retries only the one that failed. Before, the first failure ended the run.
 - The LinkedIn post and Bluesky post boxes of the News item form show as code blocks in the issue, so a tag such as `@EISS` no longer notifies a GitHub user of that name. The robot reads the text inside the block.
