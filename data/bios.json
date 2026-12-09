@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-08T16:43:38+00:00",
+  "generated_at": "2026-12-09T18:59:33+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-08T16:43:38+00:00"
+    "last_synced": "2026-12-09T18:59:33+00:00"
   },
   "members": [
     {
@@ -7027,20 +7027,117 @@
         "Cyber and emerging technology",
         "Intelligence, information and influence"
       ]
+    },
+    {
+      "id": "reza-javadi",
+      "name": "Dr Reza Javadi",
+      "country": "Iran",
+      "country_code": "ir",
+      "affiliation": "University of Tehran",
+      "position": "Academic Researcher",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor"
+      ],
+      "regions": [
+        "Europe",
+        "Middle East and North Africa"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Reza Javadi is an independent researcher specialising in International Relations, European security governance, British security policy and private military and security companies (PMSCs). He holds a PhD in European Studies (British Studies) from the University of Tehran, where his doctoral thesis received the highest classification of Excellent.\n\nHis doctoral research examined British and Russian instruments of military influence in Iraq and Syria between 2011 and 2021, with particular attention to the PMSCs. Combining documentary analysis with original interviews with military and security specialists, his research investigated the changing boundaries between state authority and non-state security provision.\n\nHis publications address the transformation and classification of PMSCs, Britain's military engagement in the Middle East, regional security dynamics and the changing architecture of the international security order. His current research explores the politics of hybrid threat construction, and the relationship between commercial security provision and state responsibility.\n\nHis broader research agenda examines how European states exercise security beyond their territorial borders and through non-state actors, with particular geographical interests in Europe and the Middle East.\n\nThrough NetSec, he seeks to develop comparative and interdisciplinary research collaborations, contribute to policy-oriented debates on transnational security challenges, and advance scholarly understanding of public–private security governance. He is particularly interested in connecting European security debates with empirical perspectives from the Middle East and developing collaborative research on the internal–external security nexus.",
+      "keywords": [
+        "European Security",
+        "Non-state actors",
+        "British Politics",
+        "Middle East Politics",
+        "PMSCs"
+      ],
+      "email": "reza.javadi@ut.ac.ir",
+      "website": "",
+      "orcid": "0009-0005-6691-4790",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/reza-javadi.jpg",
+      "source": "form",
+      "photo_source_sha256": "c16d08926783eda3dd2a3095eafac448e17d8bb8377112b530c9139af2359e7e",
+      "joined": "2026-12-09",
+      "canonical_keywords": [
+        "British politics",
+        "European security",
+        "Middle east politics",
+        "Non-state actors",
+        "Pmscs"
+      ],
+      "themes": [
+        "European and transatlantic security order",
+        "Security and defence",
+        "Transnational and human security"
+      ]
+    },
+    {
+      "id": "isabella-neumann",
+      "name": "Ms Isabella Neumann",
+      "country": "Portugal",
+      "country_code": "pt",
+      "affiliation": "University of Coimbra",
+      "position": "PhD candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Isabella Neumann is a PhD candidate in International Politics and Conflict Resolution at the University of Coimbra, Portugal, where she researches European security governance, with a focus on cybersecurity and civil–military relations. Her doctoral research examines how the growing importance of technical expertise is reshaping cooperation between civilian and military institutions in the European Union.\nShe has been a visiting researcher at the University of Oslo and the University of Groningen and has undertaken Marie Skłodowska-Curie research secondments in Czechia, Egypt and Morocco. Her experience also includes policy consulting for the EU-funded COcyber project, a European Cybersecurity Fellowship at Virtual Routes and work on dual-use technologies at EIT Digital.",
+      "keywords": [
+        "Civil-Military Relations",
+        "Cybersecurity",
+        "European Security",
+        "AI."
+      ],
+      "email": "isabellaneumannn@gmail.com",
+      "website": "",
+      "orcid": "0000-0002-7798-2706",
+      "linkedin": "https://www.linkedin.com/in/isabella-neumann-1a5a86211/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/isabella-neumann.jpg",
+      "source": "form",
+      "photo_source_sha256": "63a887f5c385026f07c0d2719b7562f36197da54e0b6e833b970d98c25985b15",
+      "joined": "2026-12-09",
+      "canonical_keywords": [
+        "AI",
+        "Civil-military relations",
+        "Cybersecurity",
+        "European security"
+      ],
+      "themes": [
+        "Cyber and emerging technology",
+        "European and transatlantic security order",
+        "Security and defence"
+      ]
     }
   ],
   "keyword_aggregate": [
     {
       "keyword": "European security",
-      "count": 18
+      "count": 20
     },
     {
       "keyword": "Cybersecurity",
-      "count": 11
+      "count": 12
     },
     {
       "keyword": "AI",
-      "count": 10
+      "count": 11
     },
     {
       "keyword": "Geopolitics",
@@ -7135,12 +7232,20 @@
       "count": 4
     },
     {
+      "keyword": "Non-state actors",
+      "count": 4
+    },
+    {
       "keyword": "Securitisation",
       "count": 4
     },
     {
       "keyword": "War",
       "count": 4
+    },
+    {
+      "keyword": "Civil-military relations",
+      "count": 3
     },
     {
       "keyword": "Cognitive warfare",
@@ -7187,10 +7292,6 @@
       "count": 3
     },
     {
-      "keyword": "Non-state actors",
-      "count": 3
-    },
-    {
       "keyword": "Regionalism",
       "count": 3
     },
@@ -7216,10 +7317,6 @@
     },
     {
       "keyword": "Civil wars",
-      "count": 2
-    },
-    {
-      "keyword": "Civil-military relations",
       "count": 2
     },
     {
@@ -7452,6 +7549,10 @@
     },
     {
       "keyword": "British army",
+      "count": 1
+    },
+    {
+      "keyword": "British politics",
       "count": 1
     },
     {
@@ -7927,6 +8028,10 @@
       "count": 1
     },
     {
+      "keyword": "Middle east politics",
+      "count": 1
+    },
+    {
       "keyword": "Migration",
       "count": 1
     },
@@ -8048,6 +8153,10 @@
     },
     {
       "keyword": "Plural peace",
+      "count": 1
+    },
+    {
+      "keyword": "Pmscs",
       "count": 1
     },
     {
@@ -8398,14 +8507,14 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 43
-    },
-    {
-      "theme": "Foreign policy and diplomacy",
-      "count": 42
+      "count": 44
     },
     {
       "theme": "Security and defence",
+      "count": 44
+    },
+    {
+      "theme": "Foreign policy and diplomacy",
       "count": 42
     },
     {
@@ -8414,11 +8523,11 @@
     },
     {
       "theme": "Transnational and human security",
-      "count": 32
+      "count": 33
     },
     {
       "theme": "European and transatlantic security order",
-      "count": 28
+      "count": 30
     },
     {
       "theme": "War, military history and armed conflict",
@@ -8662,6 +8771,7 @@
     "Medium powers": "Security and defence",
     "Metaphors": "Identity, narratives and ideational security",
     "Middle East security": "Security and defence",
+    "Middle east politics": "Security and defence",
     "Migration": "Transnational and human security",
     "Migration-security nexus": "Transnational and human security",
     "Militarisation": "Security and defence",
@@ -8810,7 +8920,7 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 94
+      "count": 96
     },
     {
       "region": "Global and cross-regional",
@@ -8830,7 +8940,7 @@
     },
     {
       "region": "Middle East and North Africa",
-      "count": 23
+      "count": 24
     },
     {
       "region": "Asia",

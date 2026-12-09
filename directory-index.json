@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-08T16:43:38+00:00",
+  "generated_at": "2026-12-09T18:59:33+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 147,
+  "count": 149,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -663,6 +663,17 @@
       "role": null,
       "affiliation": "ETH Zürich, Center for Security Studies",
       "photo": "https://netsec-cost.eu/assets/images/people/immanuel-rummel.jpg"
+    },
+    {
+      "name": "Ms Isabella Neumann",
+      "name_key": "isabella neumann",
+      "aliases": [],
+      "slug": "isabella-neumann",
+      "url": "https://netsec-cost.eu/people/isabella-neumann.html",
+      "orcid": "0000-0002-7798-2706",
+      "role": null,
+      "affiliation": "University of Coimbra",
+      "photo": "https://netsec-cost.eu/assets/images/people/isabella-neumann.jpg"
     },
     {
       "name": "Ms Isabelle Haynes",
@@ -1356,6 +1367,17 @@
       "role": "WG4 Leader · Management Committee · Greece",
       "affiliation": "University of Macedonia",
       "photo": "https://netsec-cost.eu/assets/images/people/revecca-pedi.jpg"
+    },
+    {
+      "name": "Dr Reza Javadi",
+      "name_key": "reza javadi",
+      "aliases": [],
+      "slug": "reza-javadi",
+      "url": "https://netsec-cost.eu/people/reza-javadi.html",
+      "orcid": "0009-0005-6691-4790",
+      "role": null,
+      "affiliation": "University of Tehran",
+      "photo": "https://netsec-cost.eu/assets/images/people/reza-javadi.jpg"
     },
     {
       "name": "Mr Richard Skalt",
