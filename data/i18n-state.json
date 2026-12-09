@@ -279,15 +279,15 @@
     "roadmap.html": {
       "fr": {
         "file": "roadmap.fr.html",
-        "source_sha1": "b2efd230b7bcb55aba70d8b694f22a504fcaa631",
-        "translated_on": "2026-12-08",
+        "source_sha1": "83e64a80080d86cceb4f200340cc04556df8ea90",
+        "translated_on": "2026-12-10",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "roadmap.de.html",
-        "source_sha1": "b2efd230b7bcb55aba70d8b694f22a504fcaa631",
-        "translated_on": "2026-12-08",
+        "source_sha1": "83e64a80080d86cceb4f200340cc04556df8ea90",
+        "translated_on": "2026-12-10",
         "status": "beta",
         "reviewed_by": null
       }
