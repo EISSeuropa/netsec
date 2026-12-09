@@ -3,10 +3,15 @@
   "version": 1,
   "minEligible": 10,
   "active": true,
-  "current": "laurentiu-plesca",
-  "featuredSince": "2026-12-03",
+  "current": "isabella-neumann",
+  "featuredSince": "2026-12-09",
   "pinned": null,
   "history": [
+    {
+      "id": "isabella-neumann",
+      "week": "2026-W50",
+      "date": "2026-12-09"
+    },
     {
       "id": "laurentiu-plesca",
       "week": "2026-W49",
