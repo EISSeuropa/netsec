@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-09T18:59:33+00:00",
+  "generated_at": "2026-12-10T20:54:45+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-09T18:59:33+00:00"
+    "last_synced": "2026-12-10T20:54:45+00:00"
   },
   "members": [
     {
@@ -7124,6 +7124,96 @@
         "European and transatlantic security order",
         "Security and defence"
       ]
+    },
+    {
+      "id": "chi-hsuan-cheng",
+      "name": "Dr Chi-Hsuan Cheng",
+      "country": "Netherlands",
+      "country_code": "nl",
+      "affiliation": "Independent Researcher, Amsterdam (PhD, University of Southampton)",
+      "position": "Independent Researcher",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Asia",
+        "Europe"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Dr. Chi-Hsuan Cheng is an interdisciplinary researcher specializing in comparative cybersecurity governance, digital resilience, and public-private security cooperation across Europe and East Asia. Based in Amsterdam, she holds a PhD in Sociology, Social Policy, and Criminology from the University of Southampton (2025), an MA in Criminology from National Taipei University, and a BSc in Psychology from National Cheng Kung University.   \n\nHer research examines how governments, critical infrastructure operators, and commercial cybersecurity providers coordinate threat mitigation, supply-chain security, and incident response under contrasting geopolitical and regulatory regimes. Drawing on bilingual qualitative fieldwork and socio-legal analysis, her current work translates empirical lessons from the United Kingdom and Taiwan into contemporary European cybersecurity policy, including the NIS2 Directive, DORA, and the EU Cyber Resilience Act. She is the co-author of the forthcoming Palgrave Macmillan monograph Cyber-Resilience and Security Symbiosis in Public Private Partnerships: A Comparative Criminological Study of the United Kingdom and Taiwan (2027), alongside peer-reviewed publications on digital forensics and cross-border cybercrime.",
+      "keywords": [
+        "Cybersecurity governance",
+        "Public-private partnerships",
+        "Cyber resilience",
+        "Supply chain security",
+        "Comparative European and East Asian policy"
+      ],
+      "email": "",
+      "website": "",
+      "orcid": "0000-0002-5983-4398",
+      "linkedin": "https://www.linkedin.com/in/chi-hsuan-cheng-56044a161/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/chi-hsuan-cheng.jpg",
+      "source": "form",
+      "photo_source_sha256": "04f1b1deb712a144a1e155d9c02b4a488a6baba9efeae9d9df12a016a52c1b24",
+      "joined": "2026-12-10",
+      "canonical_keywords": [
+        "Comparative european and east asian policy",
+        "Cyber resilience",
+        "Cybersecurity governance",
+        "Public-private partnerships",
+        "Supply chain security"
+      ],
+      "themes": [
+        "Cyber and emerging technology"
+      ]
+    },
+    {
+      "id": "daniel-romera-mejias",
+      "name": "Dr Daniel Romera Mejías",
+      "country": "Spain",
+      "country_code": "es",
+      "affiliation": "Universidad de Sevilla",
+      "position": "Substitute lecturer",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [],
+      "regions": [
+        "Asia",
+        "Europe"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "Daniel Romera Mejías holds a PhD in Law with Cum Laude and international distinction from the University of Seville (2025), specializing in International Relations, International Human Rights Law and multilevel governance. His academic excellence has earned him honorable mentions, including the 4th Jean Monnet Prize in Social Sciences (2024) and membership in the Alpha Sigma Nu honor society.\n\nAt the University of Seville, he lectures in the Bachelor of Laws (and joint degree programs) on Legal Institutions of the European Union and Public International Law, as well as International Treaty Law in the Master's in Legal Practice. He is also a member of the UNESCO Chair in Human Rights at UNIA and the Institute on Societies, States, and International Studies (INSEI), and currently serves as a rapporteur for Oxford International Organizations (OXIO) at the University of Oxford.\n\nHis scholarly output exceeds 20 academic publications, comprising 5 books (one monograph, one co-authored work and three edited volumes), 8 book chapters (mostly published by top-quartile SPI presses) and 9 articles in journals indexed in Web of Science, Scopus, and under CNAI standards. He has participated in two competitive research projects, completed research stays at the Université Libre de Bruxelles and the Centre for Social Studies at the University of Coimbra, delivered 18 papers at national and international conferences, and organized 6 scientific events.\n\nIn the field of public outreach and knowledge transfer, he brings legal analysis on governance and human rights to civil society through media interviews (such as Cadena COPE and RTVCyL) and articles in The Conversation that have garnered over 25,000 reads.",
+      "keywords": [
+        "China-EU Relations",
+        "Governance",
+        "Public International Law"
+      ],
+      "email": "dromera@us.es",
+      "website": "https://www.dromeram.com",
+      "orcid": "0009-0008-8284-4851",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/daniel-romera-mejias.jpg",
+      "source": "form",
+      "photo_source_sha256": "6b0206bcc1941a8682615755845b2c6ae663760b125eff218364e96181adba08",
+      "joined": "2026-12-10",
+      "canonical_keywords": [
+        "China-EU relations",
+        "Governance",
+        "Public international law"
+      ],
+      "themes": [
+        "Democracy, governance and political change"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7344,6 +7434,14 @@
       "count": 2
     },
     {
+      "keyword": "Cyber resilience",
+      "count": 2
+    },
+    {
+      "keyword": "Cybersecurity governance",
+      "count": 2
+    },
+    {
       "keyword": "Defence economics",
       "count": 2
     },
@@ -7369,6 +7467,10 @@
     },
     {
       "keyword": "Global order",
+      "count": 2
+    },
+    {
+      "keyword": "Governance",
       "count": 2
     },
     {
@@ -7568,6 +7670,10 @@
       "count": 1
     },
     {
+      "keyword": "China-EU relations",
+      "count": 1
+    },
+    {
       "keyword": "China–middle east",
       "count": 1
     },
@@ -7612,6 +7718,10 @@
       "count": 1
     },
     {
+      "keyword": "Comparative european and east asian policy",
+      "count": 1
+    },
+    {
       "keyword": "Comparative foreign policy analysis",
       "count": 1
     },
@@ -7652,19 +7762,11 @@
       "count": 1
     },
     {
-      "keyword": "Cyber resilience",
-      "count": 1
-    },
-    {
       "keyword": "Cyber statecraft",
       "count": 1
     },
     {
       "keyword": "Cybercrime",
-      "count": 1
-    },
-    {
-      "keyword": "Cybersecurity governance",
       "count": 1
     },
     {
@@ -7885,10 +7987,6 @@
     },
     {
       "keyword": "Global governance",
-      "count": 1
-    },
-    {
-      "keyword": "Governance",
       "count": 1
     },
     {
@@ -8224,11 +8322,19 @@
       "count": 1
     },
     {
+      "keyword": "Public international law",
+      "count": 1
+    },
+    {
       "keyword": "Public opinion",
       "count": 1
     },
     {
       "keyword": "Public-private ecosystems",
+      "count": 1
+    },
+    {
+      "keyword": "Public-private partnerships",
       "count": 1
     },
     {
@@ -8416,6 +8522,10 @@
       "count": 1
     },
     {
+      "keyword": "Supply chain security",
+      "count": 1
+    },
+    {
       "keyword": "Surveillance",
       "count": 1
     },
@@ -8507,7 +8617,7 @@
   "theme_aggregate": [
     {
       "theme": "Cyber and emerging technology",
-      "count": 44
+      "count": 45
     },
     {
       "theme": "Security and defence",
@@ -8554,12 +8664,12 @@
       "count": 13
     },
     {
-      "theme": "Identity, narratives and ideational security",
+      "theme": "Democracy, governance and political change",
       "count": 10
     },
     {
-      "theme": "Democracy, governance and political change",
-      "count": 9
+      "theme": "Identity, narratives and ideational security",
+      "count": 10
     },
     {
       "theme": "Peace, mediation and reconciliation",
@@ -8888,6 +8998,7 @@
     "Strategy and deterrence": "Strategy and deterrence",
     "Submarine cables": "Cyber and emerging technology",
     "Subversion": "Intelligence, information and influence",
+    "Supply chain security": "Cyber and emerging technology",
     "Surveillance": "Intelligence, information and influence",
     "Systems resilience": "Crisis management and critical systems resilience",
     "Technology spillovers": "Cyber and emerging technology",
@@ -8920,7 +9031,7 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 96
+      "count": 98
     },
     {
       "region": "Global and cross-regional",
@@ -8944,7 +9055,7 @@
     },
     {
       "region": "Asia",
-      "count": 19
+      "count": 21
     },
     {
       "region": "Africa",

@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-09T18:59:33+00:00",
+  "generated_at": "2026-12-10T20:54:45+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 149,
+  "count": 151,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -302,6 +302,17 @@
       "photo": null
     },
     {
+      "name": "Dr Chi-Hsuan Cheng",
+      "name_key": "chi cheng",
+      "aliases": [],
+      "slug": "chi-hsuan-cheng",
+      "url": "https://netsec-cost.eu/people/chi-hsuan-cheng.html",
+      "orcid": "0000-0002-5983-4398",
+      "role": null,
+      "affiliation": "Independent Researcher, Amsterdam (PhD, University of Southampton)",
+      "photo": "https://netsec-cost.eu/assets/images/people/chi-hsuan-cheng.jpg"
+    },
+    {
       "name": "Dr Chiara Libiseller",
       "name_key": "chiara libiseller",
       "aliases": [],
@@ -355,6 +366,17 @@
       "role": "Management Committee · Cyprus",
       "affiliation": "University of Nicosia",
       "photo": "https://netsec-cost.eu/assets/images/people/constantinos-adamides.jpg"
+    },
+    {
+      "name": "Dr Daniel Romera Mejías",
+      "name_key": "daniel mejias",
+      "aliases": [],
+      "slug": "daniel-romera-mejias",
+      "url": "https://netsec-cost.eu/people/daniel-romera-mejias.html",
+      "orcid": "0009-0008-8284-4851",
+      "role": null,
+      "affiliation": "Universidad de Sevilla",
+      "photo": "https://netsec-cost.eu/assets/images/people/daniel-romera-mejias.jpg"
     },
     {
       "name": "Dr Daniela Mechkaroska",
