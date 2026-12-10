@@ -4,7 +4,7 @@
   "caldesc": "Events from the NetSec COST Action (CA24154): annual conferences, training schools, policy workshops, MC plenaries. Authoritative source: https://netsec-cost.eu/#events",
   "tzid": "Europe/Stockholm",
   "refresh_days": 7,
-  "dtstamp": "20261111T120000Z",
+  "dtstamp": "20261210T120000Z",
   "events": [
     {
       "uid": "summer-school-2026@netsec-cost.eu",
@@ -406,7 +406,7 @@
         "Training School",
         "NetSec"
       ],
-      "status": "TENTATIVE",
+      "status": "CONFIRMED",
       "eventType": "training-school",
       "workingGroups": [
         2,
@@ -500,7 +500,7 @@
         "Annual Conference",
         "NetSec"
       ],
-      "status": "TENTATIVE",
+      "status": "CONFIRMED",
       "eventType": "annual-conference",
       "coHost": "joint",
       "workingGroups": [
@@ -561,6 +561,52 @@
           "de": "Zur Konferenzseite →"
         }
       }
+    },
+    {
+      "uid": "mc-meeting-2027-09@netsec-cost.eu",
+      "summary": "NetSec Management Committee meeting",
+      "description": "The Action's annual Management Committee meeting, held online. The Management Committee reviews the lessons of the first two grant periods, agrees the way forward for the Action and discusses the NetSec manifesto.\n\nAccess is restricted to MC representatives, Working Group leads and invited observers.",
+      "location": "Online",
+      "url": "https://netsec-cost.eu/#events",
+      "start": "2027-09-10T09:00",
+      "end": "2027-09-10T12:00",
+      "categories": [
+        "MC Plenary",
+        "NetSec"
+      ],
+      "status": "CONFIRMED",
+      "eventType": "mc-plenary",
+      "featured": false,
+      "displayDate": {
+        "en": "10 September 2027",
+        "fr": "10 septembre 2027",
+        "de": "10. September 2027"
+      },
+      "cardDescription": {
+        "en": "The Action's annual meeting of Management Committee representatives and Working Group leads. The Management Committee reviews the lessons of the first two grant periods, agrees the way forward for the Action and discusses the NetSec manifesto.",
+        "fr": "La réunion annuelle des représentant·es du Comité de gestion et des responsables des groupes de travail. Le Comité de gestion tire les enseignements des deux premières périodes de subvention, définit la suite de l'Action et discute du manifeste NetSec.",
+        "de": "Die jährliche Sitzung der Vertreter·innen des Management-Ausschusses und der Arbeitsgruppen-Leitungen. Der Management-Ausschuss wertet die ersten beiden Förderperioden aus, legt das weitere Vorgehen der Aktion fest und berät über das NetSec-Manifest."
+      },
+      "cardTitle": {
+        "en": "Management Committee Meeting",
+        "fr": "Réunion du Comité de gestion",
+        "de": "Sitzung des Management-Ausschusses"
+      },
+      "cardLocation": {
+        "en": "Online",
+        "fr": "En ligne",
+        "de": "Online"
+      },
+      "meta": [
+        {
+          "icon": "calendar",
+          "i18n": {
+            "en": "<strong>Online</strong> · 09:00-12:00 CEST. Access is restricted to MC representatives, Working Group leads and invited observers.",
+            "fr": "<strong>En ligne</strong> · 09h00-12h00 CEST. L'accès est réservé aux représentant·es du CG, aux responsables des groupes de travail et aux observateur·rices invité·es.",
+            "de": "<strong>Online</strong> · 09:00-12:00 CEST. Der Zugang ist auf MC-Vertreter·innen, Arbeitsgruppen-Leitungen und eingeladene Beobachter·innen beschränkt."
+          }
+        }
+      ]
     }
   ]
 }

@@ -28,6 +28,7 @@
       "start": "2027-06-08",
       "ics": "summer-school-2027",
       "deadline": { "en": "7 December 2026", "fr": "7 décembre 2026", "de": "7. Dezember 2026" },
+      "cohort": 15,
       "topics": [
         { "en": "How to research in security studies", "fr": "Comment mener une recherche en études de sécurité", "de": "Forschen in den Sicherheitsstudien" },
         { "en": "Understanding war, security, strategy, military operations and military organisations from a plurality of approaches", "fr": "Comprendre la guerre, la sécurité, la stratégie, les opérations militaires et les organisations militaires à partir d'une pluralité d'approches", "de": "Krieg, Sicherheit, Strategie, Militäroperationen und militärische Organisationen aus einer Vielfalt von Ansätzen verstehen" },
