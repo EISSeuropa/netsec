@@ -152,6 +152,14 @@ maintainer-facing audience.
 
 ### Index of changes
 
+#### Added
+
+- The events calendar lists the Management Committee meeting on 10 September 2027 (online), from the approved Work and Budget Plan for Grant Period 2. The French and German card text is a machine translation.
+
+#### Changed
+
+- The 2027 Training School and the 2027 European Security Studies Conference in Belgrade are confirmed, and the Training School edition card shows a cohort of 15 funded participants.
+
 #### Fixed
 
 - The v1.17.0 roadmap card has a French and German title and summary. The French and German strings are machine translations.
