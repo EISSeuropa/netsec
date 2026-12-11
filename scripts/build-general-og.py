@@ -3,8 +3,9 @@
 
 The card is the Open Graph image every page except /people.html unfurls as.
 The original was a hand-designed PNG (#495) with no source file. This
-regenerates it from an HTML template so the title can carry the same "Net" and
-"Sec" gradient as the home page hero, and so it stays editable.
+regenerates it from an HTML template so it stays editable. The December 2026
+layout is a flat light ground, solid EU blue on "Net" and "Sec", and a footer
+carrying the COST logo and the EU emblem, both mandatory on NetSec graphics.
 
 Reuses the headless-Chrome + CDP capture from build-og-cards.py, the same as
 build-directory-og.py, for an exact 1200x630 PNG.
@@ -52,49 +53,45 @@ CARD_HTML = """<!DOCTYPE html>
 <html lang="en"><head><meta charset="UTF-8">
 <style>
   @font-face { font-family:'Lexend'; src:url('/assets/fonts/lexend-latin.woff2') format('woff2'); font-weight:600 700; font-display:block; }
-  @font-face { font-family:'Inter'; src:url('/assets/fonts/inter-latin.woff2') format('woff2'); font-weight:400 600; font-display:block; }
+  @font-face { font-family:'Inter'; src:url('/assets/fonts/inter-latin.woff2') format('woff2'); font-weight:400 700; font-display:block; }
   * { margin:0; padding:0; box-sizing:border-box; }
   html, body { width:1200px; height:630px; }
-  body { font-family:'Inter', sans-serif; color:#0b1220; position:relative; overflow:hidden;
-    background:radial-gradient(600px 420px at 12% 0%, #dfe6fb, transparent 70%),
-               radial-gradient(520px 380px at 100% 20%, #fbeee6, transparent 70%),
-               linear-gradient(180deg, #f1f3fb, #f8f7f6); }
-  .petal { position:absolute; right:-150px; bottom:-170px; width:620px; filter:grayscale(1); opacity:.09; }
-  .frame { position:absolute; inset:0; padding:60px 68px 56px; display:flex; flex-direction:column; }
+  body { font-family:'Inter', sans-serif; color:#0b1220; background:#f6f8fc; overflow:hidden; }
+  .frame { width:1200px; height:630px; padding:56px 72px; display:flex; flex-direction:column; }
   .top { display:flex; align-items:center; justify-content:space-between; }
-  .top img { height:54px; }
-  .url { display:flex; align-items:center; gap:12px; background:#fff; border-radius:999px; padding:12px 22px;
-    font:500 21px ui-monospace, Menlo, monospace; color:#1a2236; box-shadow:0 4px 18px rgba(11,18,32,.06); }
-  .url i { width:12px; height:12px; border-radius:50%; background:#2e9e5b; }
-  .eyebrow { align-self:flex-start; margin-top:58px; display:flex; align-items:center; gap:12px;
-    border:1.5px solid #c5d0f0; background:#e6ebfb; border-radius:999px; padding:7px 18px;
-    font:600 16px 'Inter', sans-serif; letter-spacing:.16em; color:#1d2d6b; }
-  .eyebrow i { width:8px; height:8px; border-radius:50%; background:#1d2d6b; }
-  h1 { margin-top:22px; font-family:'Lexend', sans-serif; font-weight:700; font-size:82px; line-height:1.04;
-    letter-spacing:-.035em; }
-  h1 span { background:linear-gradient(135deg, #003399, #0a84ff); -webkit-background-clip:text;
-    background-clip:text; -webkit-text-fill-color:transparent; }
-  .lede { margin-top:20px; font-size:23px; line-height:1.4; color:#2b3850; max-width:860px; }
-  .lede b { font-weight:600; color:#0b1220; }
-  .foot { margin-top:auto; display:flex; align-items:flex-end; justify-content:space-between; }
-  .tags { display:flex; gap:12px; }
-  .tags span { background:#fff; border-radius:999px; padding:10px 18px; font-size:18px; font-weight:500; color:#1a2236; }
-  .eu { display:flex; align-items:center; gap:14px; font-size:17px; line-height:1.3; color:#4a5670; }
-  .eu svg { width:60px; height:40px; }
+  .top img { height:46px; display:block; }
+  .mono { font-family:ui-monospace, Menlo, monospace; }
+  .url { font-size:20px; letter-spacing:.02em; color:#2b3850; }
+  .eyebrow { margin-top:64px; font-size:17px; letter-spacing:.14em; color:#003399; }
+  h1 { margin-top:18px; font-family:'Lexend', sans-serif; font-weight:700; font-size:88px; line-height:1.02;
+    letter-spacing:-.04em; }
+  h1 span { color:#003399; }
+  .foot { margin-top:auto; padding-top:28px; border-top:1px solid rgba(11,18,32,.12); display:flex;
+    align-items:center; justify-content:space-between; gap:40px; }
+  .lede { font-size:21px; line-height:1.4; color:#2b3850; max-width:560px; }
+  .partners { display:flex; align-items:center; gap:20px; background:#fff; border-radius:14px; padding:10px 20px;
+    box-shadow:0 4px 18px rgba(20,35,80,.08); }
+  .nowrap { white-space:nowrap; }
+  .partners .cost { height:52px; display:block; }
+  .partners .rule { width:1px; height:40px; background:rgba(11,18,32,.12); }
+  .eu { display:flex; align-items:center; gap:12px; font-size:15px; font-weight:700; line-height:1.25; color:#003399; }
+  .eu svg { width:60px; height:40px; display:block; }
 </style></head>
 <body>
-  <img class="petal" src="/assets/images/brand/netsec-mark.png" alt="">
   <div class="frame">
     <div class="top">
       <img src="/assets/images/brand/netsec-lockup-primary.png" alt="">
-      <span class="url"><i></i>netsec-cost.eu</span>
+      <span class="mono url">netsec-cost.eu</span>
     </div>
-    <span class="eyebrow"><i></i>COST ACTION · EUROPEAN COOPERATION IN SCIENCE &amp; TECHNOLOGY</span>
+    <p class="mono eyebrow">COST ACTION · EUROPEAN COOPERATION IN SCIENCE &amp; TECHNOLOGY</p>
     <h1><span>Net</span>working European<br><span>Sec</span>urity Knowledge</h1>
-    <p class="lede">An inclusive, multidisciplinary network <b>bridging the academia–policy divide</b> and cultivating the next generation of European security scholars.</p>
     <div class="foot">
-      <div class="tags"><span>Security Studies</span><span>European Defence</span><span>Strategic Autonomy</span><span>Policy Impact</span></div>
-      <div class="eu">EU_FLAG<div>Funded by<br>the European Union</div></div>
+      <p class="lede">A multidisciplinary network bridging the <span class="nowrap">academia–policy</span> divide in European security studies.</p>
+      <div class="partners">
+        <img class="cost" src="/assets/images/cost-logo.jpg" alt="">
+        <span class="rule"></span>
+        <div class="eu">EU_FLAG<div>Funded by<br>the European Union</div></div>
+      </div>
     </div>
   </div>
 </body></html>
