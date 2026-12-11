@@ -7,6 +7,38 @@
   "lastBuildDate": "2026-12-14T12:00:00+01:00",
   "items": [
     {
+      "id": "virtual-mobility-grants-move-to-calls-with-the-first-call-in-2026-12",
+      "type": "announcement",
+      "pubDate": "2026-12-11T12:00:00+01:00",
+      "displayDate": {
+        "en": "11 December 2026",
+        "fr": "11 décembre 2026",
+        "de": "11. Dezember 2026"
+      },
+      "title": {
+        "en": "Virtual Mobility grants move to calls, with the first call in January 2027"
+      },
+      "summary": {
+        "en": "NetSec now awards Virtual Mobility grants through specific calls. The first call opens in January 2027. Please do not submit a Virtual Mobility application on e-COST before then."
+      },
+      "body": {
+        "en": "NetSec now awards Virtual Mobility grants through specific calls. Until now, applications were accepted on a rolling basis. The first call opens in January 2027. Please do not submit a Virtual Mobility application on e-COST before then. A Virtual Mobility grant of up to €1 300 funds online collaboration with a host organisation in another country. Eligibility is on the Grants page."
+      },
+      "cta": {
+        "href": "https://netsec-cost.eu/grants.html#virtual-mobility",
+        "external": true,
+        "i18n": {
+          "en": "Read more →",
+          "fr": "En savoir plus →",
+          "de": "Mehr erfahren →"
+        }
+      },
+      "posts": {
+        "linkedin": "Virtual Mobility grants move to calls\n\nNetSec now awards Virtual Mobility grants through specific calls. Until now, applications were accepted on a rolling basis.\n\nThe first call opens in January 2027. Please do not submit a Virtual Mobility application on e-COST before then.\n\nA Virtual Mobility grant of up to €1 300 funds online collaboration with a host organisation in another country. Eligibility is on our Grants page.\n\n#COSTAction #SecurityStudies",
+        "bluesky": "NetSec now awards Virtual Mobility grants through specific calls. The first call opens in January 2027. Please do not submit a Virtual Mobility application on e-COST before then."
+      }
+    },
+    {
       "id": "the-netsec-directory-reaches-150-people-2026-12",
       "type": "announcement",
       "pubDate": "2026-12-14T12:00:00+01:00",
