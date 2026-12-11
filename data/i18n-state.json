@@ -151,15 +151,15 @@
     "grants.html": {
       "fr": {
         "file": "grants.fr.html",
-        "source_sha1": "2428d5d1451708269eaa8e1aa7976be7259118ae",
-        "translated_on": "2026-11-15",
+        "source_sha1": "d97aa648781157d1955619e50f582609c79db2fa",
+        "translated_on": "2026-12-11",
         "status": "beta",
         "reviewed_by": null
       },
       "de": {
         "file": "grants.de.html",
-        "source_sha1": "2428d5d1451708269eaa8e1aa7976be7259118ae",
-        "translated_on": "2026-11-15",
+        "source_sha1": "d97aa648781157d1955619e50f582609c79db2fa",
+        "translated_on": "2026-12-11",
         "status": "beta",
         "reviewed_by": null
       }
