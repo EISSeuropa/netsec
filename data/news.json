@@ -4,8 +4,35 @@
   "channelDescription": "Announcements, calls, and milestones from the COST Action CA24154 (NetSec).",
   "channelLink": "https://netsec-cost.eu/#news",
   "channelLanguage": "en-GB",
-  "lastBuildDate": "2026-12-07T12:00:00+01:00",
+  "lastBuildDate": "2026-12-14T12:00:00+01:00",
   "items": [
+    {
+      "id": "the-netsec-directory-reaches-150-people-2026-12",
+      "type": "announcement",
+      "pubDate": "2026-12-14T12:00:00+01:00",
+      "displayDate": {
+        "en": "14 December 2026",
+        "fr": "14 décembre 2026",
+        "de": "14. Dezember 2026"
+      },
+      "title": {
+        "en": "The NetSec Directory reaches 150 people"
+      },
+      "summary": {
+        "en": "The NetSec directory passed 150 people this week, less than seven months after its first profiles went online."
+      },
+      "body": {
+        "en": "11 December 2026. The NetSec directory passed 150 people this week, less than seven months after its first profiles went online. The open directory of COST Action CA24154 NetSec (Networking European Security Knowledge) now lists 151 researchers, policy-makers and practitioners working in or alongside European security studies. They are based in 41 countries. Türkiye has the largest group, followed by Switzerland, France and the United Kingdom, and people from as far as Bangladesh, Colombia and Morocco have joined. Cyber and emerging technology is the most common research theme, closely followed by security and defence. Anyone looking for colleagues can filter the directory by theme and by country. About three in four members have signed up to mentor or to be mentored. A matching panel pairs the two by research theme, and the first two members have now found a mentor through it. Applicants for NetSec's Short-Term Scientific Missions can use the directory to look for a host. These COST grants fund a working visit to a host organisation in another country. \"We are really proud to expand our community step by step and to offer it a great line-up of events in 2027,\" said Dr Moritz Weiss, Action Chair. The directory is free and open to anyone working on European security. To join, add a profile through the \"Join the network\" form at netsec-cost.eu/people.html. **About NetSec** NetSec is COST Action CA24154, running from October 2025 to October 2029. It was founded by 52 researchers across 21 countries through the COST Open Call in 2024 and now brings together 50 Management Committee representatives across 31 countries. NetSec is supported by COST (European Cooperation in Science and Technology) and funded by the European Union. **Media enquiries** Use the contact form at netsec-cost.eu with \"press\" in your message."
+      },
+      "networks": [
+        "bluesky"
+      ],
+      "posts": {
+        "bluesky": "The NetSec directory passed 150 people this week, less than seven months after its first profiles went online!"
+      },
+      "image": "assets/images/news/the-netsec-directory-reaches-150-people-2026-12.jpg",
+      "imageAlt": "NetSec card reading '150 people in the NetSec directory', with the subtitle 'Researchers, policy-makers and practitioners working in or alongside European security studies', the address netsec-cost.eu/people.html and the COST and EU logos."
+    },
     {
       "id": "policy-brief-no-1-2026-strategy-beyond-rearmament-2026-12",
       "type": "publication",
