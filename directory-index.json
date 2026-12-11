@@ -1,8 +1,8 @@
 {
   "_documentation": "Public cross-site contract for linking NetSec Directory members. Match author names against members[].name_key (or your own key over members[].name), then link to members[].url. role, affiliation and photo are optional display fields (null when unset) so a consumer can render an informative chip rather than a bare link; orcid is for completeness, not a join key. See scripts/build-directory-index.py.",
-  "generated_at": "2026-12-10T20:54:45+00:00",
+  "generated_at": "2026-12-11T21:59:43+00:00",
   "source": "https://netsec-cost.eu/data/bios.json",
-  "count": 151,
+  "count": 154,
   "members": [
     {
       "name": "Mr Adam Hanzel",
@@ -267,6 +267,17 @@
       "role": null,
       "affiliation": "Ankara University",
       "photo": "https://netsec-cost.eu/assets/images/people/betul-dogan-akkas.jpg"
+    },
+    {
+      "name": "Prof. Brendan Walker-Munro",
+      "name_key": "brendan munro",
+      "aliases": [],
+      "slug": "brendan-walker-munro",
+      "url": "https://netsec-cost.eu/people/brendan-walker-munro.html",
+      "orcid": "0000-0001-5484-1145",
+      "role": null,
+      "affiliation": "Southern Cross University",
+      "photo": null
     },
     {
       "name": "Carla Sofia Ferreira Fernandes",
@@ -1028,6 +1039,17 @@
       "photo": null
     },
     {
+      "name": "Dr María Lozano Vicario",
+      "name_key": "maria vicario",
+      "aliases": [],
+      "slug": "maria-lozano-vicario",
+      "url": "https://netsec-cost.eu/people/maria-lozano-vicario.html",
+      "orcid": "0009-0006-8410-6655",
+      "role": null,
+      "affiliation": "UNED",
+      "photo": null
+    },
+    {
       "name": "Dr Marie Robin",
       "name_key": "marie robin",
       "aliases": [],
@@ -1279,6 +1301,17 @@
       "role": "Management Committee · Albania",
       "affiliation": "University of Tirana",
       "photo": "https://netsec-cost.eu/assets/images/people/noela-mahmutaj.jpg"
+    },
+    {
+      "name": "Dr Noemi Nardi",
+      "name_key": "noemi nardi",
+      "aliases": [],
+      "slug": "noemi-nardi",
+      "url": "https://netsec-cost.eu/people/noemi-nardi.html",
+      "orcid": "0009-0004-5367-4065",
+      "role": null,
+      "affiliation": "University of Padova",
+      "photo": "https://netsec-cost.eu/assets/images/people/noemi-nardi.jpg"
     },
     {
       "name": "Prof. Olivier Schmitt",
