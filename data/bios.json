@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "generated_at": "2026-12-10T20:54:45+00:00",
+  "generated_at": "2026-12-11T21:59:43+00:00",
   "source": {
     "type": "google_sheet",
     "form_url": "https://docs.google.com/forms/d/e/1FAIpQLScMRlOJkjGUttyITKD2uQJdngNU1CJtBo1UAV8Ay66TU3Utmg/viewform",
-    "last_synced": "2026-12-10T20:54:45+00:00"
+    "last_synced": "2026-12-11T21:59:43+00:00"
   },
   "members": [
     {
@@ -7214,6 +7214,148 @@
       "themes": [
         "Democracy, governance and political change"
       ]
+    },
+    {
+      "id": "maria-lozano-vicario",
+      "name": "Dr María Lozano Vicario",
+      "country": "Spain",
+      "country_code": "es",
+      "affiliation": "UNED",
+      "position": "PhD",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Europe - Eastern neighbours / Russia",
+        "Europe - Western Balkans"
+      ],
+      "stsm_hosting": "ask",
+      "wg_leadership": {},
+      "bio": "My name is María Lozano Vicario. After completing my law degree, I chose to specialize in European Union studies by pursuing a master’s degree at the UNED. For my master’s thesis, I conducted a study on the right to asylum within the framework of European Union law, which received an \"outstanding\" grade. I went on to pursue a doctorate in European Union studies, focusing my research on the convergence of the political, legal, sociological, and economic dimensions of the Union and its influence on European identity itself. My doctoral thesis defense committee consisted of Carlos Molina del Pozo, Virginia Saldaña, and José Luis Calvo González; the thesis was awarded an \"outstanding\" grade.\nI have also published articles in various journals, including *Revista Universitaria Europea*, *Diario La Ley*, *Revista Derecho y Economía de la Integración*, *Revista Integración y Cooperación Internacional*, *Tendencias Sociales*, and *Revista Estudios Jurídicos*, among others.\nI have authored two published book chapters, with two more currently awaiting publication.\nFurthermore, I have participated in numerous academic conferences, such as the 11th International Congress on the European Union (covering European integration, security, and fundamental rights); the 2nd International Congress on Civil Law in Jurisprudence (focusing on current trends in family and succession law); the 11th Congress on \"The Time of Rights\"; and the International Congress on Private Law, Digitalization, and AI (addressing new challenges in contract law, succession, and civil liability).\nAdditionally, I have continued to expand my knowledge in both legal and political science fields by completing various courses in Spanish, English, and French.",
+      "keywords": [
+        "European Union",
+        "separatism",
+        "nationalism"
+      ],
+      "email": "mlozanovicario@gmail.com",
+      "website": "",
+      "orcid": "0009-0006-8410-6655",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-11",
+      "canonical_keywords": [
+        "EU",
+        "Nationalism",
+        "Separatism"
+      ],
+      "themes": [
+        "Democracy, governance and political change",
+        "EU, UN and other international organisations",
+        "War, military history and armed conflict"
+      ]
+    },
+    {
+      "id": "noemi-nardi",
+      "name": "Dr Noemi Nardi",
+      "country": "Italy",
+      "country_code": "it",
+      "affiliation": "University of Padova",
+      "position": "PhD candidate",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentee"
+      ],
+      "regions": [
+        "Europe",
+        "Global and cross-regional",
+        "Middle East and North Africa"
+      ],
+      "wg_leadership": {},
+      "bio": "I am Noemi Nardi, a second-year PhD candidate in the International Joint PhD program in Religion, Culture and Public Life at the University of Padova.\n\nMy research focuses on international security, in particular the history of Italian and international terrorism and of counterterrorism and security policies at national and European level. My approach is based primarily on archival research, combined with an institutional and political science perspective, in order to investigate the events and phenomena of the 1980s and 1990s from a broader and more comprehensive perspective.\n\nMy professional and academic path has taken me through a range of experiences, from a diplomatic institution to early work in security consulting. More than anything, I have been shaped by multicultural environments, which have broadened my worldview and strengthened my belief in building strong networks.\n\nI am convinced that cooperation, resilience and shared values can drive meaningful change, and that younger generations have a crucial role in shaping a better future. For this reason, I would be glad to gain experience and exchange scientific ideas and perspectives within a network such as the European NetSec.",
+      "keywords": [
+        "security policies",
+        "terrorism",
+        "counter-terrorism",
+        "international relations",
+        "contemporary history"
+      ],
+      "email": "noemi.nardi@phd.unipd.it",
+      "website": "",
+      "orcid": "0009-0004-5367-4065",
+      "linkedin": "https://www.linkedin.com/in/noemi-nardi-318761226/",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "assets/images/people/noemi-nardi.jpg",
+      "source": "form",
+      "photo_source_sha256": "bf9aa21d0bc1b5a7027bd43d1a2be4e099c1b4c3b1ce8ed091e52ad45a4b749f",
+      "joined": "2026-12-11",
+      "canonical_keywords": [
+        "Contemporary history",
+        "Counter-terrorism",
+        "International relations",
+        "Security policies",
+        "Terrorism"
+      ],
+      "themes": [
+        "Disciplines, theory and methods",
+        "Transnational and human security"
+      ]
+    },
+    {
+      "id": "brendan-walker-munro",
+      "name": "Prof. Brendan Walker-Munro",
+      "country": "Australia",
+      "country_code": "au",
+      "affiliation": "Southern Cross University",
+      "position": "Assoc Prof",
+      "roles": [],
+      "wgs": [],
+      "mentorship": [
+        "mentor-full"
+      ],
+      "regions": [
+        "Asia",
+        "Europe",
+        "Global and cross-regional",
+        "Middle East and North Africa",
+        "The Americas"
+      ],
+      "stsm_hosting": "yes",
+      "wg_leadership": {},
+      "bio": "Dr Brendan Walker-Munro is an Associate Professor (Law) with the Faculty of Business, Law & the Arts at Southern Cross University. Brendan's focus is on \"research security\", the use of law and policy to protect university research from national security threats such as espionage, foreign interference, hacking, and technology transfer. He also researches other aspects at the intersection of national security law and higher education, such as research funding, privacy, and digital security.",
+      "keywords": [
+        "research security",
+        "national security",
+        "higher education"
+      ],
+      "email": "",
+      "website": "https://researchportal.scu.edu.au/esploro/profile/brendan_walkermunro/overview",
+      "orcid": "0000-0001-5484-1145",
+      "linkedin": "",
+      "twitter": "",
+      "bluesky": "",
+      "mastodon": "",
+      "photo": "",
+      "source": "form",
+      "joined": "2026-12-11",
+      "canonical_keywords": [
+        "Higher education",
+        "National security",
+        "Research security"
+      ],
+      "themes": [
+        "Disciplines, theory and methods",
+        "Security and defence"
+      ]
     }
   ],
   "keyword_aggregate": [
@@ -7243,6 +7385,10 @@
     },
     {
       "keyword": "Foreign policy",
+      "count": 6
+    },
+    {
+      "keyword": "International relations",
       "count": 6
     },
     {
@@ -7290,7 +7436,7 @@
       "count": 5
     },
     {
-      "keyword": "International relations",
+      "keyword": "National security",
       "count": 5
     },
     {
@@ -7311,10 +7457,6 @@
     },
     {
       "keyword": "Intelligence studies",
-      "count": 4
-    },
-    {
-      "keyword": "National security",
       "count": 4
     },
     {
@@ -7339,6 +7481,10 @@
     },
     {
       "keyword": "Cognitive warfare",
+      "count": 3
+    },
+    {
+      "keyword": "Counter-terrorism",
       "count": 3
     },
     {
@@ -7374,6 +7520,10 @@
       "count": 3
     },
     {
+      "keyword": "EU",
+      "count": 3
+    },
+    {
       "keyword": "European strategic autonomy",
       "count": 3
     },
@@ -7391,6 +7541,10 @@
     },
     {
       "keyword": "Strategic studies",
+      "count": 3
+    },
+    {
+      "keyword": "Terrorism",
       "count": 3
     },
     {
@@ -7422,10 +7576,6 @@
       "count": 2
     },
     {
-      "keyword": "Counter-terrorism",
-      "count": 2
-    },
-    {
       "keyword": "Counterterrorism",
       "count": 2
     },
@@ -7443,10 +7593,6 @@
     },
     {
       "keyword": "Defence economics",
-      "count": 2
-    },
-    {
-      "keyword": "EU",
       "count": 2
     },
     {
@@ -7518,6 +7664,10 @@
       "count": 2
     },
     {
+      "keyword": "Nationalism",
+      "count": 2
+    },
+    {
       "keyword": "Non-state armed groups",
       "count": 2
     },
@@ -7558,15 +7708,15 @@
       "count": 2
     },
     {
+      "keyword": "Separatism",
+      "count": 2
+    },
+    {
       "keyword": "Small states",
       "count": 2
     },
     {
       "keyword": "Strategic competition",
-      "count": 2
-    },
-    {
-      "keyword": "Terrorism",
       "count": 2
     },
     {
@@ -7723,6 +7873,10 @@
     },
     {
       "keyword": "Comparative foreign policy analysis",
+      "count": 1
+    },
+    {
+      "keyword": "Contemporary history",
       "count": 1
     },
     {
@@ -8002,6 +8156,10 @@
       "count": 1
     },
     {
+      "keyword": "Higher education",
+      "count": 1
+    },
+    {
       "keyword": "Homophily",
       "count": 1
     },
@@ -8179,10 +8337,6 @@
     },
     {
       "keyword": "Narratives and ideational security",
-      "count": 1
-    },
-    {
-      "keyword": "Nationalism",
       "count": 1
     },
     {
@@ -8386,6 +8540,10 @@
       "count": 1
     },
     {
+      "keyword": "Research security",
+      "count": 1
+    },
+    {
       "keyword": "Resilience",
       "count": 1
     },
@@ -8426,6 +8584,10 @@
       "count": 1
     },
     {
+      "keyword": "Security policies",
+      "count": 1
+    },
+    {
       "keyword": "Security politics",
       "count": 1
     },
@@ -8443,10 +8605,6 @@
     },
     {
       "keyword": "Security sector reforms",
-      "count": 1
-    },
-    {
-      "keyword": "Separatism",
       "count": 1
     },
     {
@@ -8621,7 +8779,7 @@
     },
     {
       "theme": "Security and defence",
-      "count": 44
+      "count": 45
     },
     {
       "theme": "Foreign policy and diplomacy",
@@ -8629,11 +8787,11 @@
     },
     {
       "theme": "Disciplines, theory and methods",
-      "count": 38
+      "count": 40
     },
     {
       "theme": "Transnational and human security",
-      "count": 33
+      "count": 34
     },
     {
       "theme": "European and transatlantic security order",
@@ -8641,7 +8799,7 @@
     },
     {
       "theme": "War, military history and armed conflict",
-      "count": 27
+      "count": 28
     },
     {
       "theme": "Strategy and deterrence",
@@ -8653,7 +8811,7 @@
     },
     {
       "theme": "EU, UN and other international organisations",
-      "count": 15
+      "count": 16
     },
     {
       "theme": "Crisis management and critical systems resilience",
@@ -8665,7 +8823,7 @@
     },
     {
       "theme": "Democracy, governance and political change",
-      "count": 10
+      "count": 11
     },
     {
       "theme": "Identity, narratives and ideational security",
@@ -8954,6 +9112,7 @@
     "Requirements": "Cyber and emerging technology",
     "Research ethics": "Disciplines, theory and methods",
     "Research methods": "Disciplines, theory and methods",
+    "Research security": "Disciplines, theory and methods",
     "Resilience": "Crisis management and critical systems resilience",
     "Risk reduction": "Crisis management and critical systems resilience",
     "Role theory": "Disciplines, theory and methods",
@@ -9031,31 +9190,31 @@
   "region_aggregate": [
     {
       "region": "Europe",
-      "count": 98
+      "count": 101
     },
     {
       "region": "Global and cross-regional",
-      "count": 72
+      "count": 74
     },
     {
       "region": "Europe - Eastern neighbours / Russia",
-      "count": 34
+      "count": 35
     },
     {
       "region": "Europe - Western Balkans",
-      "count": 32
-    },
-    {
-      "region": "The Americas",
-      "count": 25
+      "count": 33
     },
     {
       "region": "Middle East and North Africa",
-      "count": 24
+      "count": 26
+    },
+    {
+      "region": "The Americas",
+      "count": 26
     },
     {
       "region": "Asia",
-      "count": 21
+      "count": 22
     },
     {
       "region": "Africa",
