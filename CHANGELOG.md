@@ -159,6 +159,7 @@ maintainer-facing audience.
 #### Changed
 
 - The 2027 Training School and the 2027 European Security Studies Conference in Belgrade are confirmed, and the Training School edition card shows a cohort of 15 funded participants.
+- The Virtual Mobility card on the Grants page says the grant now opens through specific calls, with the first call in January 2027, and asks applicants to wait until then. The e-COST apply button is removed from that card. The French and German text is a machine translation.
 
 #### Fixed
 
