@@ -100,6 +100,12 @@ SKIP_HOSTS = {
                                 # users (GET 200 from a browser) and
                                 # the handle netsec-cost.eu resolves to
                                 # a real DID; confirmed 2026-06-03.
+    "welcometoserbia.gov.rs",   # Serbian tourism portal, linked from
+                                # the ESSC 2027 practical information
+                                # (EN, FR, DE). Passed at 12:19 UTC on
+                                # 2026-12-11, then returned HTTP 500
+                                # to the Actions runner on two runs of
+                                # PR #2359 eleven minutes apart.
 }
 
 # Domains skipped together with every subdomain (suffix match, not exact
